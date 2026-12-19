@@ -64,6 +64,8 @@ export type GrammatikAnimation =
   | { typ: 'andocken'; beispiele: { stamm: string; suffixe: string[]; de: string }[]; hinweis?: string }
   | { typ: 'buchstaben'; buchstaben: { zeichen: string; wie: string; beispiel: string; de: string }[] }
   | { typ: 'satzbau'; paare: { de: string[]; tr: string[]; weg?: number[]; hinweis?: string }[] }
+  // Vierfach-Vokalharmonie (mi/mı/mu/mü): 2×2-Tabelle, das Teilchen fliegt neben das Wort
+  | { typ: 'vierfach'; beispiele: { wort: string; teilchen: string; de: string }[] }
 
 export interface Grammatik {
   id: string

@@ -1,0 +1,836 @@
+{
+  "id": "b1-k04",
+  "buch": 1,
+  "nummer": 4,
+  "titel": "Çay mı, kahve mi?",
+  "untertitel": "Abendtee auf dem Balkon",
+  "einleitung": "Der erste Abend bei Familie Yılmaz. Auf dem Balkon schenkt Babaanne Tee ein, Mehmet kommt nach Hause – und Lukas tritt gleich in ein kleines Fettnäpfchen. Alle haben Fragen an ihn.",
+  "einstiegsphase": true,
+  "szene": {
+    "bild": "balkon"
+  },
+  "neueWoerter": [
+    {
+      "lemma": "kahve",
+      "de": "Kaffee",
+      "wortart": "Nomen",
+      "bild": "kaffee",
+      "einstieg": true,
+      "eselsbruecke": "kahve → „Kaffee“: Das Wort ist über das Türkische nach Europa gewandert!"
+    },
+    {
+      "lemma": "şeker",
+      "de": "Zucker",
+      "wortart": "Nomen",
+      "bild": "zucker",
+      "einstieg": true,
+      "eselsbruecke": "„Şeker“ klingt wie „Zucker“ mit sch – und Zuckerfest heißt auf Türkisch „Şeker Bayramı“."
+    },
+    {
+      "lemma": "su",
+      "de": "Wasser",
+      "wortart": "Nomen",
+      "bild": "wasser",
+      "einstieg": true
+    },
+    {
+      "lemma": "yorgun",
+      "de": "müde",
+      "wortart": "Adjektiv",
+      "bild": "muede",
+      "einstieg": true
+    },
+    {
+      "lemma": "balkon",
+      "de": "Balkon",
+      "wortart": "Nomen",
+      "bild": "balkon",
+      "einstieg": true
+    },
+    {
+      "lemma": "mi",
+      "de": "Fragewort für Ja/Nein-Fragen (wie ein gesprochenes Fragezeichen)",
+      "wortart": "Fragewort",
+      "hinweis": "Je nach letztem Vokal: mi, mı, mu oder mü. Es wird getrennt geschrieben."
+    },
+    {
+      "lemma": "türk kahvesi",
+      "de": "türkischer Mokka",
+      "wortart": "Ausdruck",
+      "hinweis": "Sehr stark, in kleinen Tassen, mit dem Satz in der Tasse. Wörtlich: „Türken-Kaffee“."
+    },
+    {
+      "lemma": "sıcak",
+      "de": "heiß, warm",
+      "wortart": "Adjektiv"
+    },
+    {
+      "lemma": "lütfen",
+      "de": "bitte",
+      "wortart": "Wort",
+      "eselsbruecke": "Klingt wie „Lüften“ – bitte das Fenster lüften!"
+    },
+    {
+      "lemma": "tabii",
+      "de": "natürlich, klar",
+      "wortart": "Wort"
+    },
+    {
+      "lemma": "ya",
+      "de": "und …? (bei Rückfragen)",
+      "wortart": "Wort",
+      "hinweis": "„Ya sen?“ = „Und du?“ – sehr praktisch, um eine Frage zurückzugeben."
+    },
+    {
+      "lemma": "sen",
+      "de": "du",
+      "wortart": "Pronomen"
+    },
+    {
+      "lemma": "Alman",
+      "de": "deutsch; Deutsche(r)",
+      "wortart": "Nomen / Adjektiv"
+    },
+    {
+      "lemma": "biraz",
+      "de": "ein bisschen, etwas",
+      "wortart": "Wort"
+    },
+    {
+      "lemma": "afiyet olsun",
+      "de": "Guten Appetit! / Wohl bekomm's!",
+      "wortart": "Ausdruck",
+      "hinweis": "Sagt man, wenn jemand isst oder trinkt. Die Antwort ist einfach „Teşekkürler!“."
+    }
+  ],
+  "text": [
+    {
+      "sprecher": "erzaehler",
+      "tr": "Balkon. Deniz, çay, aile ve iki kedi.",
+      "de": "Der Balkon. Das Meer, Tee, die Familie und zwei Katzen."
+    },
+    {
+      "sprecher": "mehmet",
+      "tr": "Merhaba! Merhaba anne!",
+      "de": "Hallo! Hallo Mama!"
+    },
+    {
+      "sprecher": "ayse",
+      "tr": "Hoş geldin, Mehmet!",
+      "de": "Willkommen zu Hause, Mehmet!"
+    },
+    {
+      "sprecher": "mehmet",
+      "tr": "Hoş bulduk! Çocuklar nasıl?",
+      "de": "Danke! Wie geht's den Kindern?"
+    },
+    {
+      "sprecher": "ayse",
+      "tr": "Çocuklar iyi.",
+      "de": "Den Kindern geht's gut."
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Mehmet, çay mı, kahve mi?",
+      "de": "Mehmet, Tee oder Kaffee?"
+    },
+    {
+      "sprecher": "mehmet",
+      "tr": "Türk kahvesi, lütfen.",
+      "de": "Einen türkischen Mokka, bitte."
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Tabii! Ya sen, Lukas? Çay mı, kahve mi?",
+      "de": "Natürlich! Und du, Lukas? Tee oder Kaffee?"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Ben… kahve, lütfen.",
+      "de": "Ich … nehme Kaffee, bitte."
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Kahve mi?",
+      "de": "Kaffee?"
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Lukas… çay!",
+      "de": "(flüstert) Lukas … Tee!"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Çay! Ben çay, lütfen!",
+      "de": "Tee! Ich nehme Tee, bitte!"
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Tabii! Şeker? Bir şeker mi, iki şeker mi?",
+      "de": "Natürlich! Zucker? Ein Stück oder zwei?"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Hayır, teşekkürler.",
+      "de": "Nein, danke."
+    },
+    {
+      "sprecher": "can",
+      "tr": "Ben iki şeker!",
+      "de": "Ich will zwei Stück!"
+    },
+    {
+      "sprecher": "ayse",
+      "tr": "Can, hayır! Bir şeker.",
+      "de": "Can, nein! Ein Stück."
+    },
+    {
+      "sprecher": "can",
+      "tr": "Çay sıcak mı?",
+      "de": "Ist der Tee heiß?"
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Evet, çok sıcak!",
+      "de": "Ja, sehr heiß!"
+    },
+    {
+      "sprecher": "can",
+      "tr": "Anne, su!",
+      "de": "Mama, Wasser!"
+    },
+    {
+      "sprecher": "ayse",
+      "tr": "Lütfen?",
+      "de": "„Bitte“?"
+    },
+    {
+      "sprecher": "can",
+      "tr": "Su, lütfen!",
+      "de": "Wasser, bitte!"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Bu kim? Pamuk mu?",
+      "de": "Wer ist das? Pamuk?"
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Hayır, o Pamuk değil. O Duman.",
+      "de": "Nein, das ist nicht Pamuk. Das ist Duman."
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Lukas, havalimanı büyük mü?",
+      "de": "Lukas, ist der Flughafen groß?"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Evet, çok büyük!",
+      "de": "Ja, sehr groß!"
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Ya oda? Oda küçük mü?",
+      "de": "Und das Zimmer? Ist das Zimmer klein?"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Biraz küçük ama çok güzel. Yatak, masa, kitaplar, pencere ve deniz… çok güzel!",
+      "de": "Ein bisschen klein, aber sehr schön. Bett, Tisch, Bücher, das Fenster und das Meer … wunderschön!"
+    },
+    {
+      "sprecher": "mehmet",
+      "tr": "Ve valiz çok büyük, değil mi?",
+      "de": "Und der Koffer ist sehr groß, oder?"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Evet! Valiz büyük, oda küçük!",
+      "de": "Ja! Der Koffer ist groß, das Zimmer klein!"
+    },
+    {
+      "sprecher": "can",
+      "tr": "Lukas Alman mı?",
+      "de": "Ist Lukas Deutscher?"
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Evet, Lukas Alman.",
+      "de": "Ja, Lukas ist Deutscher."
+    },
+    {
+      "sprecher": "can",
+      "tr": "Almanya büyük mü?",
+      "de": "Ist Deutschland groß?"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Evet, büyük. Ama İstanbul da çok büyük!",
+      "de": "Ja, groß. Aber İstanbul ist auch sehr groß!"
+    },
+    {
+      "sprecher": "ayse",
+      "tr": "Elif, Lukas yorgun mu?",
+      "de": "Elif, ist Lukas müde?"
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Evet, biraz yorgun.",
+      "de": "Ja, ein bisschen müde."
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Hayır, hayır! Sorun yok.",
+      "de": "Nein, nein! Kein Problem."
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Çay! Afiyet olsun!",
+      "de": "Der Tee! Wohl bekomm's!"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Teşekkürler! Çay çok güzel, değil mi?",
+      "de": "Danke! Der Tee ist sehr gut, oder?"
+    },
+    {
+      "sprecher": "can",
+      "tr": "Babaanne, Lukas da kardeş mi?",
+      "de": "Oma, ist Lukas jetzt auch ein Bruder?"
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Evet! Yeni bir kardeş, yeni bir aile.",
+      "de": "Ja! Ein neuer Bruder, eine neue Familie."
+    }
+  ],
+  "formen": {
+    "mı": {
+      "lemma": "mi",
+      "de": "Fragewort (nach a oder ı)",
+      "hinweis": "Letzter Vokal a oder ı → mı. Zum Beispiel: çay mı?",
+      "teile": [
+        {
+          "t": "mı",
+          "de": "Frage",
+          "grammatik": "fragepartikel"
+        }
+      ]
+    },
+    "mu": {
+      "lemma": "mi",
+      "de": "Fragewort (nach o oder u)",
+      "hinweis": "Letzter Vokal o oder u → mu. Zum Beispiel: yorgun mu?",
+      "teile": [
+        {
+          "t": "mu",
+          "de": "Frage",
+          "grammatik": "fragepartikel"
+        }
+      ]
+    },
+    "mü": {
+      "lemma": "mi",
+      "de": "Fragewort (nach ö oder ü)",
+      "hinweis": "Letzter Vokal ö oder ü → mü. Zum Beispiel: büyük mü?",
+      "teile": [
+        {
+          "t": "mü",
+          "de": "Frage",
+          "grammatik": "fragepartikel"
+        }
+      ]
+    },
+    "türk kahvesi": {
+      "lemma": "türk kahvesi",
+      "de": "türkischer Mokka",
+      "vorschau": true,
+      "hinweis": "Das -si verbindet zwei Wörter zu einem (wie „Türken-Kaffee“). Diese Verbindung lernst du später genauer kennen.",
+      "teile": [
+        {
+          "t": "Türk",
+          "de": "türkisch"
+        },
+        {
+          "t": "kahve",
+          "de": "Kaffee"
+        },
+        {
+          "t": "si",
+          "de": "Verbindung",
+          "grammatik": "possessiv"
+        }
+      ]
+    }
+  },
+  "grammatik": {
+    "id": "fragepartikel",
+    "titel": "Fragen mit mi, mı, mu, mü",
+    "erklaerung": [
+      "Ja/Nein-Fragen sind im Türkischen ganz einfach: Du nimmst einen normalen Satz und setzt **mi** dahinter – wie ein gesprochenes Fragezeichen. **Lukas Alman.** (Lukas ist Deutscher.) → **Lukas Alman mı?** (Ist Lukas Deutscher?)",
+      "Die Satzstellung bleibt gleich! Du musst nichts umstellen wie im Deutschen („Lukas ist …“ → „Ist Lukas …?“).",
+      "**mi** passt sich dem letzten Vokal des Wortes davor an – diesmal gibt es **vier** Formen. Das ist die **große Vokalharmonie**: Sie achtet darauf, ob der Vokal vorne oder hinten im Mund gesprochen wird UND ob die Lippen breit oder rund sind.",
+      "**e, i → mi** · **a, ı → mı** · **o, u → mu** · **ö, ü → mü**",
+      "**mi** wird immer getrennt geschrieben, aber zusammen mit dem Wort davor gesprochen: „çay-mı“. Die Stimme geht auf dem Wort **vor** mi nach oben.",
+      "Doppelt hält besser: **Çay mı, kahve mi?** heißt „Tee oder Kaffee?“ – so fragst du nach einer Auswahl."
+    ],
+    "beispiele": [
+      {
+        "tr": "Çay mı, kahve mi?",
+        "de": "Tee oder Kaffee?"
+      },
+      {
+        "tr": "Lukas Alman mı?",
+        "de": "Ist Lukas Deutscher?"
+      },
+      {
+        "tr": "Lukas yorgun mu?",
+        "de": "Ist Lukas müde?"
+      },
+      {
+        "tr": "Havalimanı büyük mü?",
+        "de": "Ist der Flughafen groß?"
+      },
+      {
+        "tr": "Bir şeker mi, iki şeker mi?",
+        "de": "Ein Stück Zucker oder zwei?"
+      }
+    ],
+    "animation": {
+      "typ": "vierfach",
+      "beispiele": [
+        {
+          "wort": "kahve",
+          "teilchen": "mi",
+          "de": "Kaffee?"
+        },
+        {
+          "wort": "çay",
+          "teilchen": "mı",
+          "de": "Tee?"
+        },
+        {
+          "wort": "yorgun",
+          "teilchen": "mu",
+          "de": "müde?"
+        },
+        {
+          "wort": "büyük",
+          "teilchen": "mü",
+          "de": "groß?"
+        },
+        {
+          "wort": "şeker",
+          "teilchen": "mi",
+          "de": "Zucker?"
+        },
+        {
+          "wort": "sıcak",
+          "teilchen": "mı",
+          "de": "heiß?"
+        },
+        {
+          "wort": "küçük",
+          "teilchen": "mü",
+          "de": "klein?"
+        }
+      ]
+    },
+    "eselsbruecke": "Die Lippen bleiben, wie sie sind: Sind sie beim letzten Vokal **rund** (o, u, ö, ü), bleiben sie auch beim Fragewort rund: **mu, mü**. Sind sie **breit** (a, ı, e, i), bleibt es breit: **mı, mi**. Sag laut „yorgun mu“ – deine Lippen müssen sich gar nicht bewegen!",
+    "typischeFehler": [
+      "Das Fragewort anhängen: „çaymı“. Richtig: getrennt schreiben – „çay mı“.",
+      "Den Satz umstellen wie im Deutschen. Im Türkischen bleibt alles, wie es ist – nur **mi** kommt dazu.",
+      "„mi“ zusätzlich zu einem Fragewort benutzen: „Bu kim mi?“ ist falsch. Bei kim, ne und nasıl gibt es kein mi.",
+      "Nur die zwei Formen von -ler/-lar im Kopf haben: Bei mi gibt es vier Formen – „büyük mü“, nicht „büyük mi“."
+    ]
+  },
+  "uebungen": [
+    {
+      "typ": "luecke",
+      "satz": "Çay ___, kahve mi?",
+      "de": "Tee oder Kaffee?",
+      "loesungen": [
+        "mı"
+      ],
+      "wortbank": [
+        "mi",
+        "mı",
+        "mu",
+        "mü"
+      ],
+      "tipp": "Der letzte Vokal in „çay“ ist a."
+    },
+    {
+      "typ": "luecke",
+      "satz": "Havalimanı büyük ___?",
+      "de": "Ist der Flughafen groß?",
+      "loesungen": [
+        "mü"
+      ],
+      "wortbank": [
+        "mi",
+        "mı",
+        "mu",
+        "mü"
+      ],
+      "tipp": "Der letzte Vokal in „büyük“ ist ü – die Lippen sind rund."
+    },
+    {
+      "typ": "hoeren",
+      "audio": "Bir şeker mi, iki şeker mi?",
+      "frage": "Was fragt Babaanne?",
+      "optionen": [
+        "Ein oder zwei Stück Zucker?",
+        "Tee oder Kaffee?",
+        "Ist der Tee heiß?"
+      ],
+      "richtig": 0,
+      "tipp": "şeker = Zucker, iki = zwei."
+    },
+    {
+      "typ": "luecke",
+      "satz": "Lukas yorgun ___?",
+      "de": "Ist Lukas müde?",
+      "loesungen": [
+        "mu"
+      ],
+      "wortbank": [
+        "mi",
+        "mı",
+        "mu",
+        "mü"
+      ],
+      "tipp": "Der letzte Vokal in „yorgun“ ist u."
+    },
+    {
+      "typ": "reihenfolge",
+      "de": "Tee oder Kaffee?",
+      "loesung": "Çay mı, kahve mi?",
+      "tipp": "Nach jedem der beiden Getränke kommt ein Fragewort."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie fragst du: „Ist Lukas Deutscher?“",
+      "optionen": [
+        "Lukas Alman mı?",
+        "Lukas Alman mi?",
+        "Lukas Alman mu?"
+      ],
+      "richtig": 0,
+      "tipp": "Der letzte Vokal in „Alman“ ist a.",
+      "erklaerung": "Alman → letzter Vokal a → **mı**."
+    },
+    {
+      "typ": "hoeren",
+      "audio": "Lukas yorgun mu?",
+      "frage": "Was wird gefragt?",
+      "optionen": [
+        "Ist Lukas müde?",
+        "Ist Lukas Deutscher?",
+        "Ist Lukas groß?"
+      ],
+      "richtig": 0,
+      "tipp": "yorgun = müde."
+    },
+    {
+      "typ": "luecke",
+      "satz": "Bu kahve ___?",
+      "de": "Ist das Kaffee?",
+      "loesungen": [
+        "mi"
+      ],
+      "wortbank": [
+        "mi",
+        "mı",
+        "mu",
+        "mü"
+      ],
+      "tipp": "Der letzte Vokal in „kahve“ ist e."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Babaanne gibt dir ein Glas Tee und sagt etwas. Was sagt man dabei?",
+      "optionen": [
+        "Afiyet olsun!",
+        "Hoş bulduk!",
+        "Sorun yok!"
+      ],
+      "richtig": 0,
+      "tipp": "Man wünscht, dass es schmeckt."
+    },
+    {
+      "typ": "reihenfolge",
+      "de": "Ich nehme Tee, bitte.",
+      "loesung": "Ben çay, lütfen.",
+      "tipp": "Wörtlich: „Ich – Tee – bitte.“"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Can ruft: „Anne, su!“ – Was fehlt, damit es höflich ist?",
+      "optionen": [
+        "lütfen",
+        "tabii",
+        "biraz"
+      ],
+      "richtig": 0,
+      "tipp": "Das Zauberwort!"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Welche Frage ist FALSCH?",
+      "optionen": [
+        "Bu kim mi?",
+        "Bu çay mı?",
+        "Bu kahve mi?"
+      ],
+      "richtig": 0,
+      "tipp": "Ein Satz hat schon ein Fragewort.",
+      "erklaerung": "Mit kim, ne oder nasıl ist der Satz schon eine Frage – dann kommt kein mi dazu. Richtig: „Bu kim?“"
+    }
+  ],
+  "dialog": {
+    "figur": "fatma",
+    "situation": "Abends auf dem Balkon. Babaanne schenkt Tee ein – und hat ein paar Fragen an dich. Sie ist älter: Sei höflich!",
+    "start": "n1",
+    "knoten": {
+      "n1": {
+        "sagt": "Lukas, çay mı, kahve mi?",
+        "de": "Lukas, Tee oder Kaffee?",
+        "antworten": [
+          {
+            "tr": "Çay, lütfen.",
+            "de": "Tee, bitte.",
+            "weiter": "n2",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Kahve, lütfen.",
+            "de": "Kaffee, bitte.",
+            "weiter": "n2",
+            "bewertung": "geht",
+            "rueckmeldung": "Geht natürlich auch! Aber beim Abendtee auf dem Balkon trinkt man … çay. 😉"
+          },
+          {
+            "tr": "Evet.",
+            "de": "Ja.",
+            "weiter": "n1",
+            "bewertung": "falsch",
+            "rueckmeldung": "Babaanne fragt „Tee ODER Kaffee?“ – „ja“ passt da nicht. Sag: „Çay, lütfen.“"
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "çay lütfen",
+            "ben çay lütfen",
+            "çay",
+            "kahve lütfen",
+            "ben kahve lütfen",
+            "türk kahvesi lütfen",
+            "çay lütfen teşekkürler"
+          ],
+          "weiter": "n2",
+          "hilfe": "Nenn ein Getränk und sag „bitte“: „… lütfen.“"
+        }
+      },
+      "n2": {
+        "sagt": "Tabii! Şeker? Bir şeker mi, iki şeker mi?",
+        "de": "Natürlich! Zucker? Ein Stück oder zwei?",
+        "antworten": [
+          {
+            "tr": "Bir şeker, lütfen.",
+            "de": "Ein Stück, bitte.",
+            "weiter": "n3",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Hayır, teşekkürler.",
+            "de": "Nein, danke.",
+            "weiter": "n3",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Şeker mı?",
+            "de": "Zucker?",
+            "weiter": "n2",
+            "bewertung": "falsch",
+            "rueckmeldung": "Achtung Vokalharmonie: Der letzte Vokal in „şeker“ ist e → „şeker mi“. Und Babaanne wartet auf eine Antwort, keine Frage. 😊"
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "bir şeker lütfen",
+            "iki şeker lütfen",
+            "hayır teşekkürler",
+            "bir şeker",
+            "iki şeker",
+            "hayır",
+            "biraz şeker lütfen"
+          ],
+          "weiter": "n3",
+          "hilfe": "Sag „bir şeker“ / „iki şeker“ – oder „Hayır, teşekkürler.“"
+        }
+      },
+      "n3": {
+        "sagt": "Lukas, oda küçük mü?",
+        "de": "Lukas, ist das Zimmer klein?",
+        "antworten": [
+          {
+            "tr": "Biraz küçük ama çok güzel!",
+            "de": "Ein bisschen klein, aber sehr schön!",
+            "weiter": "n4",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Hayır, oda çok güzel!",
+            "de": "Nein, das Zimmer ist sehr schön!",
+            "weiter": "n4",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Oda küçük mü?",
+            "de": "Ist das Zimmer klein?",
+            "weiter": "n3",
+            "bewertung": "falsch",
+            "rueckmeldung": "Du wiederholst Babaannes Frage. Antworte lieber mit „Hayır, …“ oder „Biraz küçük ama …“."
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "biraz küçük ama çok güzel",
+            "hayır oda çok güzel",
+            "hayır çok güzel",
+            "evet biraz küçük",
+            "oda çok güzel",
+            "çok güzel",
+            "biraz küçük ama güzel",
+            "evet biraz küçük ama çok güzel"
+          ],
+          "weiter": "n4",
+          "hilfe": "Zum Beispiel: „Biraz küçük ama çok güzel!“"
+        }
+      },
+      "n4": {
+        "sagt": "Çay! Afiyet olsun!",
+        "de": "Hier ist dein Tee! Wohl bekomm's!",
+        "antworten": [
+          {
+            "tr": "Teşekkürler!",
+            "de": "Danke!",
+            "weiter": "n5",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Hoş bulduk!",
+            "de": "Danke! (Antwort auf „Willkommen“)",
+            "weiter": "n4",
+            "bewertung": "falsch",
+            "rueckmeldung": "„Hoş bulduk“ ist die Antwort auf „Hoş geldin“. Auf „Afiyet olsun“ sagst du einfach „Teşekkürler!“"
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "teşekkürler",
+            "çok teşekkürler",
+            "teşekkürler babaanne"
+          ],
+          "weiter": "n5",
+          "hilfe": "Bedank dich einfach."
+        }
+      },
+      "n5": {
+        "sagt": "Çay sıcak mı?",
+        "de": "Ist der Tee heiß?",
+        "antworten": [
+          {
+            "tr": "Evet, çok sıcak!",
+            "de": "Ja, sehr heiß!",
+            "weiter": "n6",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Evet, biraz sıcak. Ama çok güzel!",
+            "de": "Ja, ein bisschen heiß. Aber sehr gut!",
+            "weiter": "n6",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Evet, çok sıcak mı!",
+            "de": "Ja, sehr heiß?!",
+            "weiter": "n5",
+            "bewertung": "falsch",
+            "rueckmeldung": "„mı“ macht eine Frage daraus – in der Antwort brauchst du es nicht: „Evet, çok sıcak!“"
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "evet çok sıcak",
+            "evet sıcak",
+            "çok sıcak",
+            "evet biraz sıcak",
+            "biraz sıcak"
+          ],
+          "weiter": "n6",
+          "hilfe": "heiß = sıcak"
+        }
+      },
+      "n6": {
+        "sagt": "Ve çay güzel mi?",
+        "de": "Und ist der Tee gut?",
+        "antworten": [
+          {
+            "tr": "Evet, çok güzel! Ya siz? Çay mı, kahve mi?",
+            "de": "Ja, sehr gut! Und Sie? Tee oder Kaffee?",
+            "weiter": "n7",
+            "bewertung": "gut",
+            "rueckmeldung": "Sehr höflich – mit „siz“ und einer Gegenfrage. Babaanne ist begeistert!"
+          },
+          {
+            "tr": "Evet, çok güzel! Teşekkürler!",
+            "de": "Ja, sehr gut! Danke!",
+            "weiter": "n7",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Ya sen? Çay mı, kahve mi?",
+            "de": "Und du? Tee oder Kaffee?",
+            "weiter": "n7",
+            "bewertung": "geht",
+            "rueckmeldung": "Lieb gemeint! Zu Babaanne sagt man aber höflich „siz“: „Ya siz?“"
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "evet çok güzel",
+            "evet çok güzel teşekkürler",
+            "çok güzel",
+            "evet güzel",
+            "evet çok güzel ya siz",
+            "evet çok güzel ya siz çay mı kahve mi"
+          ],
+          "weiter": "n7",
+          "hilfe": "Zum Beispiel: „Evet, çok güzel!“"
+        }
+      },
+      "n7": {
+        "sagt": "Ben çay, tabii! Yeni bir kardeş, yeni bir aile… Ne güzel!",
+        "de": "Ich nehme natürlich Tee! Ein neuer Bruder, eine neue Familie … Wie schön!",
+        "ende": true
+      }
+    }
+  },
+  "zuPruefen": [
+    {
+      "stelle": "Ben çay, lütfen. / Ben… kahve, lütfen.",
+      "grund": "Verkürzte Bestellung ohne Verb („Ich – Tee – bitte“). Umgangssprachlich üblich? Vollständig wäre „Ben çay alayım, lütfen.“ – das kommt erst später."
+    },
+    {
+      "stelle": "Babaanne, Lukas da kardeş mi?",
+      "grund": "Kindliche Frage „Ist Lukas jetzt auch ein Bruder?“ – klingt das natürlich? Alternative: „Lukas da artık abim mi?“ (zu schwer für Kapitel 4)."
+    },
+    {
+      "stelle": "Elif, Lukas yorgun mu?",
+      "grund": "Ayşe fragt Elif in Lukas' Beisein – höflich genug? Direkt wäre „Lukas, yorgun musun?“ (Endung -sun kommt erst in Kapitel 5)."
+    }
+  ]
+}

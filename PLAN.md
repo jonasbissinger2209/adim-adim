@@ -51,7 +51,7 @@ adim-adim/
 | 1 | Merhaba! | Aussprache, Sätze ohne „sein“ | ✅ fertig |
 | 2 | Bu kim? | bu/o, kim?/ne?, bir | ✅ fertig |
 | 3 | Yeni bir oda | Mehrzahl -ler/-lar, kleine Vokalharmonie | ✅ fertig |
-| 4 | Çay mı, kahve mi? | Fragewort mi/mı/mu/mü, große Vokalharmonie | Tee mit der ganzen Familie (wiederholt anne, babaanne, kardeş, değil, siz, ben) |
+| 4 | Çay mı, kahve mi? | Fragewort mi/mı/mu/mü, große Vokalharmonie | ✅ fertig |
 | 5 | Ben Almanım | Endungen für „sein“ | |
 | 6 | Pamuk nerede? | Ort -de/-da/-te/-ta | |
 | 7 | Evde ne var? | var/yok, değil | |

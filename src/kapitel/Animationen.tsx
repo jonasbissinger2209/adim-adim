@@ -9,6 +9,7 @@ import type { GrammatikAnimation } from '../typen/inhalt'
 export function GrammatikAnimationAnzeige({ animation }: { animation: GrammatikAnimation }) {
   if (animation.typ === 'andocken') return <Andocken a={animation} />
   if (animation.typ === 'buchstaben') return <Buchstaben a={animation} />
+  if (animation.typ === 'vierfach') return <Vierfach a={animation} />
   return <Satzbau a={animation} />
 }
 
@@ -214,6 +215,114 @@ function Satzbau({ a }: { a: Extract<GrammatikAnimation, { typ: 'satzbau' }> }) 
         )}
         <Punkte anzahl={a.paare.length} aktiv={i} setAktiv={setI} />
         <Knopf art="zweit" onClick={() => setI((i + 1) % a.paare.length)} className="px-3 py-2 text-sm">
+          Weiter →
+        </Knopf>
+      </div>
+    </div>
+  )
+}
+
+/* Große Vokalharmonie: Welches der vier Teilchen passt? */
+const VIERFACH = [
+  { vokale: 'ei', teilchen: 'mi', zeile: 'vorne', spalte: 'breit' },
+  { vokale: 'öü', teilchen: 'mü', zeile: 'vorne', spalte: 'rund' },
+  { vokale: 'aı', teilchen: 'mı', zeile: 'hinten', spalte: 'breit' },
+  { vokale: 'ou', teilchen: 'mu', zeile: 'hinten', spalte: 'rund' },
+]
+
+function Vierfach({ a }: { a: Extract<GrammatikAnimation, { typ: 'vierfach' }> }) {
+  const [i, setI] = useState(0)
+  const [phase, setPhase] = useState(0)
+  const [lauf, setLauf] = useState(0)
+  const b = a.beispiele[i]
+  const lv = letzterVokal(b.wort)
+  const zelle = lv ? VIERFACH.findIndex((z) => z.vokale.includes(lv.vokal)) : -1
+
+  useEffect(() => {
+    setPhase(0)
+    const t = [
+      setTimeout(() => setPhase(1), 700),
+      setTimeout(() => setPhase(2), 1500),
+      setTimeout(() => {
+        setPhase(3)
+        sprich(`${b.wort} ${b.teilchen}?`)
+      }, 2400),
+    ]
+    return () => t.forEach(clearTimeout)
+  }, [i, lauf, b])
+
+  return (
+    <div className="rounded-3xl bg-white p-5">
+      <div className="flex min-h-20 items-center justify-center gap-3">
+        <span className="flex rounded-xl bg-nacht px-3 py-2 text-3xl font-bold text-white">
+          {[...b.wort].map((c, k) => {
+            const markiert = phase >= 1 && lv && k === lv.index
+            return (
+              <motion.span key={k} animate={markiert ? { scale: [1, 1.5, 1.2], y: [0, -6, 0] } : { scale: 1 }} className={markiert ? 'rounded bg-white px-0.5 text-tuerkis' : ''}>
+                {c}
+              </motion.span>
+            )
+          })}
+        </span>
+        <AnimatePresence>
+          {phase >= 3 && (
+            <motion.span
+              key={`${i}-${lauf}`}
+              initial={{ y: -70, opacity: 0, scale: 0.6 }}
+              animate={{ y: 0, opacity: 1, scale: 1 }}
+              transition={{ type: 'spring', stiffness: 260, damping: 15 }}
+              className="rounded-xl bg-terra px-3 py-2 text-3xl font-bold text-white"
+            >
+              {b.teilchen}?
+            </motion.span>
+          )}
+        </AnimatePresence>
+      </div>
+      <div className="mt-4 grid grid-cols-[auto_1fr_1fr] gap-2 text-center">
+        <span />
+        <span className="text-xs font-semibold text-nacht/60">Lippen breit</span>
+        <span className="text-xs font-semibold text-nacht/60">Lippen rund 👄</span>
+        {(['vorne', 'hinten'] as const).map((zeile) => (
+          <div key={zeile} className="contents">
+            <span className="self-center text-left text-xs font-semibold text-nacht/60">{zeile === 'vorne' ? 'vorne im Mund' : 'hinten im Mund'}</span>
+            {VIERFACH.filter((z) => z.zeile === zeile).map((z) => {
+              const aktiv = phase >= 2 && VIERFACH[zelle] === z
+              return (
+                <motion.div
+                  key={z.teilchen}
+                  animate={aktiv ? { scale: [1, 1.08, 1] } : { scale: 1 }}
+                  className={`rounded-2xl px-2 py-3 transition-colors ${aktiv ? 'bg-tuerkis text-white shadow-[0_4px_0_#0b6e70]' : 'bg-sand/30'}`}
+                >
+                  <div className="text-sm opacity-80">{[...z.vokale].join(', ')}</div>
+                  <div className="text-2xl font-bold">{z.teilchen}</div>
+                </motion.div>
+              )
+            })}
+          </div>
+        ))}
+      </div>
+      <div className="mt-3 min-h-14 text-center">
+        {phase >= 1 && lv && (
+          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-[15px]">
+            Letzter Vokal: <strong className="text-tuerkis">{lv.vokal}</strong>
+            {phase >= 2 && zelle >= 0 && <> → <strong>{VIERFACH[zelle].teilchen}</strong></>}
+          </motion.div>
+        )}
+        {phase >= 3 && (
+          <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} className="mt-1 text-lg">
+            <strong>
+              {b.wort} {b.teilchen}?
+            </strong>{' '}
+            = {b.de}
+          </motion.div>
+        )}
+      </div>
+      <div className="mt-3 flex items-center justify-between gap-2">
+        <Knopf art="zweit" onClick={() => setLauf((l) => l + 1)} className="px-3 py-2 text-sm">
+          ↻ Nochmal
+        </Knopf>
+        <Punkte anzahl={a.beispiele.length} aktiv={i} setAktiv={setI} />
+        <Knopf art="zweit" onClick={() => setI((i + 1) % a.beispiele.length)} className="px-3 py-2 text-sm">
           Weiter →
         </Knopf>
       </div>

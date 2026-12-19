@@ -286,10 +286,126 @@ function SzeneZimmer() {
   )
 }
 
+
+/* Tulpenförmiges Teeglas (ince belli bardak) auf Untertasse, mit Dampf. */
+function Teeglas({ x, y, s = 1, dampf = true }: { x: number; y: number; s?: number; dampf?: boolean }) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      {dampf && (
+        <motion.path
+          d="M0 -30 q-5 -7 0 -14 q5 -7 0 -14"
+          fill="none"
+          stroke="#ffffff"
+          strokeWidth="2.5"
+          strokeLinecap="round"
+          animate={{ opacity: [0, 0.9, 0], y: [4, -6, -14] }}
+          transition={{ duration: 2.4, repeat: Infinity, ease: 'easeOut' }}
+        />
+      )}
+      <ellipse cx="0" cy="2" rx="13" ry="3.5" fill="#d64545" />
+      <path d="M-8 -26 Q-10 -18 -4 -12 Q-8 -4 -6 0 L6 0 Q8 -4 4 -12 Q10 -18 8 -26 Z" fill="#b5451b" opacity="0.92" />
+      <path d="M-8 -26 L8 -26" stroke="#ffffff" strokeWidth="1.5" opacity="0.8" />
+      <path d="M-5 -22 Q-6 -17 -2 -13" stroke="#ffffff" strokeWidth="1.2" fill="none" opacity="0.6" />
+    </g>
+  )
+}
+
+function SzeneBalkon() {
+  return (
+    <svg viewBox="0 0 400 220" className="w-full h-auto" role="img" aria-label="Abendtee auf dem Balkon mit Blick aufs Meer">
+      <defs>
+        <linearGradient id="abendhimmel" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#5b6fa8" />
+          <stop offset="0.55" stopColor="#f2a07b" />
+          <stop offset="1" stopColor="#f6d39a" />
+        </linearGradient>
+      </defs>
+      <rect width="400" height="220" fill="url(#abendhimmel)" />
+      <motion.circle cx="175" cy="84" r="16" fill="#ffd27a" animate={{ cy: [82, 88, 82] }} transition={{ duration: 6, repeat: Infinity }} />
+      <Skyline y={108} farbe="#7a6f9b" />
+      <rect x="0" y="106" width="400" height="60" fill="#3d7fa8" />
+      {[0, 1, 2, 3].map((i) => (
+        <motion.rect
+          key={i}
+          x={160 + (i % 2) * 10}
+          y={112 + i * 7}
+          width={30 - i * 4}
+          height="2.5"
+          rx="1.25"
+          fill="#ffd27a"
+          animate={{ opacity: [0.3, 0.9, 0.3] }}
+          transition={{ duration: 2, repeat: Infinity, delay: i * 0.4 }}
+        />
+      ))}
+      <g clipPath="url(#balkonmeer)">
+        <Wellen y={122} farbe="#ffe2b0" dauer={6} />
+        <Wellen y={138} farbe="#ffe2b0" dauer={7} />
+      </g>
+      <clipPath id="balkonmeer">
+        <rect x="0" y="106" width="400" height="60" />
+      </clipPath>
+      <motion.g initial={{ x: 60 }} animate={{ x: [60, 150, 60] }} transition={{ duration: 30, repeat: Infinity, ease: 'linear' }}>
+        <g transform="translate(0 116) scale(0.5)">
+          <Vapur />
+        </g>
+      </motion.g>
+      {/* Balkonboden und Geländer */}
+      <rect x="0" y="166" width="400" height="54" fill="#c98f6b" />
+      <rect x="0" y="140" width="400" height="5" fill="#ffffff" opacity="0.9" />
+      {Array.from({ length: 21 }, (_, i) => (
+        <rect key={i} x={i * 20 + 4} y="145" width="3" height="22" fill="#ffffff" opacity="0.75" />
+      ))}
+      {/* Blumentöpfe */}
+      <g transform="translate(20 150)">
+        <path d="M0 18 L4 0 L22 0 L26 18 Z" fill={F.terra} transform="translate(0 0)" />
+        <circle cx="8" cy="-6" r="9" fill={F.salbei} />
+        <circle cx="18" cy="-10" r="10" fill="#5e9c7c" />
+        <circle cx="12" cy="-16" r="4" fill="#e85d75" />
+        <circle cx="21" cy="-20" r="3.5" fill="#f6c453" />
+      </g>
+      {/* Tischchen mit Tee */}
+      <rect x="140" y="170" width="120" height="8" rx="3" fill="#8b5e3c" />
+      <rect x="150" y="178" width="6" height="34" fill="#8b5e3c" />
+      <rect x="244" y="178" width="6" height="34" fill="#8b5e3c" />
+      {/* Çaydanlık: Teekanne auf Kanne */}
+      <g transform="translate(166 132)">
+        <rect x="-14" y="18" width="28" height="20" rx="6" fill="#c0c7cf" />
+        <rect x="-10" y="2" width="20" height="16" rx="5" fill="#dfe4ea" />
+        <rect x="-3" y="-3" width="6" height="5" rx="2" fill="#9aa3ad" />
+        <path d="M10 8 Q20 6 22 0" stroke="#dfe4ea" strokeWidth="3" fill="none" />
+        <path d="M14 26 Q24 22 26 16" stroke="#c0c7cf" strokeWidth="3.5" fill="none" />
+      </g>
+      <Teeglas x={200} y={168} />
+      <Teeglas x={226} y={168} s={0.9} />
+      <Teeglas x={250} y={168} s={0.8} dampf={false} />
+      {/* Kaffeetasse für Mehmet */}
+      <g transform="translate(140 158)">
+        <ellipse cx="0" cy="10" rx="9" ry="2.5" fill="#ffffff" />
+        <path d="M-6 0 L6 0 L5 9 L-5 9 Z" fill="#ffffff" stroke="#e5e7eb" />
+        <rect x="-6" y="0" width="12" height="2" fill="#4a2c1d" />
+      </g>
+      {/* Pamuk schläft auf dem Boden */}
+      <g transform="translate(300 172)">
+        <ellipse cx="20" cy="22" rx="24" ry="11" fill="#ffffff" />
+        <circle cx="38" cy="16" r="9" fill="#ffffff" />
+        <path d="M32 9 L34 3 L38 9 Z M40 9 L44 3 L45 10 Z" fill="#ffffff" />
+        <path d="M35 17 q2 1.5 4 0 M40 17 q2 1.5 4 0" stroke={F.nacht} strokeWidth="1.2" fill="none" />
+        <motion.g animate={{ scale: [1, 1.04, 1] }} transition={{ duration: 2.5, repeat: Infinity }} style={{ originX: '20px', originY: '22px' }}>
+          <path d="M-2 24 Q-10 18 -4 12" stroke="#ffffff" strokeWidth="5" strokeLinecap="round" fill="none" />
+        </motion.g>
+        <motion.text x="50" y="0" fontSize="11" fill={F.nacht} animate={{ opacity: [0, 1, 0], y: [0, -8, -14] }} transition={{ duration: 3, repeat: Infinity }}>
+          z
+        </motion.text>
+      </g>
+    </svg>
+  )
+}
+
 const SZENEN: Record<string, () => ReactNode> = {
   flughafen: SzeneFlughafen,
   kadikoy: SzeneKadikoy,
   zimmer: SzeneZimmer,
+  balkon: SzeneBalkon,
 }
 
 export function Szene({ name }: { name: string }) {
@@ -301,6 +417,87 @@ export function Szene({ name }: { name: string }) {
 /* ---------------- Wortbilder ---------------- */
 
 const WORTBILDER: Record<string, ReactNode> = {
+  tee: (
+    <g transform="translate(50 74) scale(1.9)">
+      <Teeglas x={0} y={0} />
+    </g>
+  ),
+  kaffee: (
+    <g>
+      <motion.path
+        d="M44 30 q-5 -7 0 -14 M56 30 q-5 -7 0 -14"
+        stroke="#ffffff"
+        strokeWidth="3"
+        strokeLinecap="round"
+        fill="none"
+        animate={{ opacity: [0, 1, 0], y: [4, -4, -8] }}
+        transition={{ duration: 2.4, repeat: Infinity }}
+      />
+      <ellipse cx="50" cy="78" rx="30" ry="7" fill="#ffffff" stroke="#e5e7eb" />
+      <path d="M30 40 L70 40 L66 74 L34 74 Z" fill="#ffffff" stroke="#e5e7eb" />
+      <path d="M30 46 L70 46 L69 52 L31 52 Z" fill={F.tuerkis} />
+      <ellipse cx="50" cy="40" rx="20" ry="4" fill="#4a2c1d" />
+      <path d="M69 48 Q82 50 78 60 Q74 66 67 64" stroke="#e5e7eb" strokeWidth="5" fill="none" />
+    </g>
+  ),
+  zucker: (
+    <g>
+      {[
+        [26, 52],
+        [50, 52],
+        [38, 30],
+      ].map(([x, y], i) => (
+        <g key={i}>
+          <rect x={x} y={y} width="24" height="24" rx="3" fill="#ffffff" stroke="#e5e7eb" strokeWidth="2" />
+          <path d={`M${x} ${y} l6 -6 h24 l-6 6 Z`} fill="#f8fafc" stroke="#e5e7eb" strokeWidth="2" />
+          <path d={`M${x + 24} ${y} l6 -6 v24 l-6 6 Z`} fill="#eef2f6" stroke="#e5e7eb" strokeWidth="2" />
+        </g>
+      ))}
+    </g>
+  ),
+  wasser: (
+    <g>
+      <path d="M30 22 L70 22 L64 86 L36 86 Z" fill="#e8f6fb" stroke="#bfe3ee" strokeWidth="2.5" />
+      <motion.path
+        d="M33 46 Q42 42 50 46 T67 46 L64 86 L36 86 Z"
+        fill={F.meer}
+        opacity="0.8"
+        animate={{ d: ['M33 46 Q42 42 50 46 T67 46 L64 86 L36 86 Z', 'M33 46 Q42 50 50 46 T67 46 L64 86 L36 86 Z', 'M33 46 Q42 42 50 46 T67 46 L64 86 L36 86 Z'] }}
+        transition={{ duration: 2, repeat: Infinity }}
+      />
+      <circle cx="44" cy="66" r="2.5" fill="#ffffff" opacity="0.7" />
+      <circle cx="56" cy="74" r="2" fill="#ffffff" opacity="0.7" />
+    </g>
+  ),
+  muede: (
+    <g>
+      <circle cx="46" cy="56" r="26" fill="#f1c27d" />
+      <path d="M33 54 q5 4 10 0 M50 54 q5 4 10 0" stroke={F.nacht} strokeWidth="2.5" fill="none" strokeLinecap="round" />
+      <ellipse cx="46" cy="68" rx="5" ry="6" fill={F.nacht} />
+      <motion.g animate={{ opacity: [0, 1, 0], y: [6, -4, -10] }} transition={{ duration: 2.6, repeat: Infinity }}>
+        <text x="68" y="34" fontSize="16" fontWeight="700" fill={F.tuerkis}>
+          z
+        </text>
+        <text x="78" y="22" fontSize="12" fontWeight="700" fill={F.tuerkis}>
+          z
+        </text>
+      </motion.g>
+    </g>
+  ),
+  balkon: (
+    <g>
+      <rect x="10" y="12" width="80" height="44" rx="6" fill="#f2a07b" />
+      <rect x="10" y="40" width="80" height="16" fill="#3d7fa8" />
+      <circle cx="68" cy="36" r="7" fill="#ffd27a" />
+      <rect x="10" y="56" width="80" height="30" fill="#c98f6b" />
+      <rect x="10" y="50" width="80" height="4" fill="#ffffff" />
+      {[0, 1, 2, 3, 4, 5, 6].map((i) => (
+        <rect key={i} x={14 + i * 12} y="54" width="2.5" height="16" fill="#ffffff" />
+      ))}
+      <path d="M18 86 L21 74 L33 74 L36 86 Z" fill={F.terra} />
+      <circle cx="27" cy="70" r="7" fill={F.salbei} />
+    </g>
+  ),
   winken: (
     <g>
       <motion.g style={{ originX: '50px', originY: '80px' }} animate={{ rotate: [-12, 12, -12] }} transition={{ duration: 1.2, repeat: Infinity }}>
