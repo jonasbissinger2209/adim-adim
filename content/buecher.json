@@ -1,0 +1,38 @@
+[
+  {
+    "nummer": 1,
+    "titel": "İstanbul'a Hoş Geldin!",
+    "untertitel": "Willkommen in İstanbul!",
+    "niveau": "A0 → A1",
+    "wortziel": 300,
+    "kapitelGeplant": 20,
+    "beschreibung": "Lukas aus Köln zieht für ein Jahr nach İstanbul zu Familie Yılmaz. Erste Worte, erste Freunde – und ein altes Foto."
+  },
+  {
+    "nummer": 2,
+    "titel": "Eski Mektuplar",
+    "untertitel": "Alte Briefe",
+    "niveau": "A1 → A2",
+    "wortziel": 700,
+    "kapitelGeplant": 22,
+    "beschreibung": "Die Uni beginnt, Lukas verliebt sich – und die Suche nach Babaannes Bruder Ahmet beginnt."
+  },
+  {
+    "nummer": 3,
+    "titel": "Karadeniz'e Yolculuk",
+    "untertitel": "Reise ans Schwarze Meer",
+    "niveau": "A2",
+    "wortziel": 1200,
+    "kapitelGeplant": 24,
+    "beschreibung": "Eine Reise quer durch die Türkei in Babaannes Heimatdorf. Dort kennt jemand Ahmet noch …"
+  },
+  {
+    "nummer": 4,
+    "titel": "Kavuşma",
+    "untertitel": "Das Wiedersehen",
+    "niveau": "A2 → B1",
+    "wortziel": 2000,
+    "kapitelGeplant": 30,
+    "beschreibung": "Die Spur führt nach Köln. Ein Wiedersehen nach 60 Jahren – und Lukas muss sich entscheiden."
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "buch": 1,
+  "titel": "Abschlusstest Buch 1",
+  "vorlaeufig": true,
+  "hinweis": "Probeversion: Dieser Test deckt erst Kapitel 1–3 ab. Der richtige Abschlusstest folgt, wenn Buch 1 komplett ist.",
+  "bestehenAb": 0.7,
+  "bereiche": [
+    {
+      "id": "lesen",
+      "titel": "Lesen",
+      "lesetext": [
+        { "sprecher": "erzaehler", "tr": "Bu bir ev. Ev çok büyük ve çok güzel.", "de": "Das ist ein Haus. Das Haus ist sehr groß und sehr schön." },
+        { "sprecher": "erzaehler", "tr": "Bu Can. Can bir çocuk.", "de": "Das ist Can. Can ist ein Kind." },
+        { "sprecher": "erzaehler", "tr": "Ve bu Pamuk. Pamuk bir kedi.", "de": "Und das ist Pamuk. Pamuk ist ein Kater." },
+        { "sprecher": "erzaehler", "tr": "Pamuk küçük değil. Pamuk büyük!", "de": "Pamuk ist nicht klein. Pamuk ist groß!" }
+      ],
+      "uebungen": [
+        { "typ": "auswahl", "frage": "Wie ist das Haus?", "optionen": ["groß und schön", "klein und neu", "klein, aber schön"], "richtig": 0, "tipp": "Lies den ersten Satz noch einmal." },
+        { "typ": "auswahl", "frage": "Wer ist Can?", "optionen": ["ein Kind", "eine Katze", "der Vater"], "richtig": 0, "tipp": "çocuk = Kind." },
+        { "typ": "auswahl", "frage": "Ist Pamuk klein?", "optionen": ["Nein, Pamuk ist groß.", "Ja, Pamuk ist klein.", "Pamuk ist neu."], "richtig": 0, "tipp": "değil = nicht." }
+      ]
+    },
+    {
+      "id": "hoeren",
+      "titel": "Hören",
+      "uebungen": [
+        { "typ": "hoeren", "audio": "Hoş geldin!", "frage": "Was hörst du?", "optionen": ["Willkommen!", "Danke!", "Kein Problem!"], "richtig": 0, "tipp": "Das sagt man, wenn jemand ankommt." },
+        { "typ": "hoeren", "audio": "İki kedi.", "frage": "Was hörst du?", "optionen": ["zwei Katzen", "ein Kind", "zwei Fenster"], "richtig": 0, "tipp": "iki = zwei." },
+        { "typ": "hoeren", "audio": "Yeni bir oda.", "frage": "Was hörst du?", "optionen": ["ein neues Zimmer", "ein großes Haus", "ein neues Buch"], "richtig": 0, "tipp": "yeni = neu." }
+      ]
+    },
+    {
+      "id": "wortschatz",
+      "titel": "Wortschatz",
+      "uebungen": [
+        { "typ": "auswahl", "frage": "Was heißt „deniz“?", "optionen": ["Meer", "Fenster", "Zimmer"], "richtig": 0, "tipp": "Man sieht es aus Lukas' Fenster." },
+        { "typ": "auswahl", "frage": "Was heißt „yatak“?", "optionen": ["Bett", "Tisch", "Koffer"], "richtig": 0, "tipp": "Die Katzen springen darauf." },
+        { "typ": "auswahl", "frage": "Was heißt „kardeş“?", "optionen": ["Bruder oder Schwester", "Mutter", "Oma"], "richtig": 0, "tipp": "Can ist Elifs …" },
+        { "typ": "luecke", "satz": "Bir yatak, bir masa ___ iki pencere.", "de": "Ein Bett, ein Tisch und zwei Fenster.", "loesungen": ["ve"], "wortbank": ["ve", "ama", "de"], "tipp": "ve = und." }
+      ]
+    },
+    {
+      "id": "grammatik",
+      "titel": "Grammatik",
+      "uebungen": [
+        { "typ": "suffix", "stamm": "ev", "aufgabe": "Mehrzahl: Häuser", "bausteine": ["ler", "lar"], "loesung": "evler", "tipp": "Letzter Vokal: e." },
+        { "typ": "suffix", "stamm": "kitap", "aufgabe": "Mehrzahl: Bücher", "bausteine": ["ler", "lar"], "loesung": "kitaplar", "tipp": "Letzter Vokal: a." },
+        { "typ": "auswahl", "frage": "Du fragst nach einer Person: „Wer ist das?“", "optionen": ["Bu kim?", "Bu ne?", "Bu nasıl?"], "richtig": 0, "tipp": "kim = wer." },
+        { "typ": "auswahl", "frage": "„Viele Bücher“ heißt …", "optionen": ["çok kitap", "çok kitaplar", "çok kitapler"], "richtig": 0, "tipp": "Nach „çok“ keine Mehrzahl." }
+      ]
+    },
+    {
+      "id": "dialog",
+      "titel": "Gespräch",
+      "uebungen": [
+        { "typ": "auswahl", "frage": "Ayşe sagt: „Hoş geldin!“ – Du antwortest:", "optionen": ["Hoş bulduk!", "Hoş geldin!", "Hayır!"], "richtig": 0, "tipp": "Die feste Antwort." },
+        { "typ": "auswahl", "frage": "Mehmet fragt: „Nasılsın?“ – Du antwortest:", "optionen": ["İyiyim, teşekkürler.", "Bu bir valiz.", "Evet, ben Lukas."], "richtig": 0, "tipp": "Er fragt, wie es dir geht." },
+        { "typ": "auswahl", "frage": "Du fragst Babaanne höflich, wie es ihr geht:", "optionen": ["Siz nasılsınız?", "Nasılsın?", "Bu kim?"], "richtig": 0, "tipp": "Höflich = siz." },
+        { "typ": "auswahl", "frage": "Elif sagt: „Kediler! Yatak yeni!“ – Du bleibst ganz entspannt:", "optionen": ["Sorun yok!", "Hoş bulduk!", "Değil mi?"], "richtig": 0, "tipp": "„Kein Problem!“" }
+      ]
+    }
+  ]
+}

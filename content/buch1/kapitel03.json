@@ -1,0 +1,715 @@
+{
+  "id": "b1-k03",
+  "buch": 1,
+  "nummer": 3,
+  "titel": "Yeni bir oda",
+  "untertitel": "Ein neues Zimmer",
+  "einleitung": "Elif zeigt Lukas sein Zimmer im obersten Stock. Vom Fenster aus sieht man etwas Wunderschönes. Und dann stürmt Can mit zwei Katzen herein … und von unten ruft die Großmutter.",
+  "einstiegsphase": true,
+  "szene": {
+    "bild": "zimmer"
+  },
+  "neueWoerter": [
+    {
+      "lemma": "oda",
+      "de": "Zimmer",
+      "wortart": "Nomen",
+      "bild": "zimmer",
+      "einstieg": true
+    },
+    {
+      "lemma": "yatak",
+      "de": "Bett",
+      "wortart": "Nomen",
+      "bild": "bett",
+      "einstieg": true
+    },
+    {
+      "lemma": "pencere",
+      "de": "Fenster",
+      "wortart": "Nomen",
+      "bild": "fenster",
+      "einstieg": true
+    },
+    {
+      "lemma": "deniz",
+      "de": "Meer",
+      "wortart": "Nomen",
+      "bild": "meer",
+      "einstieg": true,
+      "hinweis": "Deniz ist in der Türkei auch ein beliebter Vorname – für Frauen und Männer."
+    },
+    {
+      "lemma": "kitap",
+      "de": "Buch",
+      "wortart": "Nomen",
+      "bild": "buch",
+      "einstieg": true
+    },
+    {
+      "lemma": "masa",
+      "de": "Tisch",
+      "wortart": "Nomen",
+      "bild": "tisch"
+    },
+    {
+      "lemma": "yeni",
+      "de": "neu",
+      "wortart": "Adjektiv"
+    },
+    {
+      "lemma": "küçük",
+      "de": "klein",
+      "wortart": "Adjektiv",
+      "eselsbruecke": "„Küçük“ klingt wie „Kütschük“ – ein kleines Küken: küçük!"
+    },
+    {
+      "lemma": "ama",
+      "de": "aber",
+      "wortart": "Wort"
+    },
+    {
+      "lemma": "iki",
+      "de": "zwei",
+      "wortart": "Zahl"
+    },
+    {
+      "lemma": "değil mi",
+      "de": "nicht wahr?, oder?",
+      "wortart": "Ausdruck",
+      "hinweis": "Steht am Satzende, wie unser „…, oder?“. Das „mi“ lernst du in Kapitel 4 genauer kennen."
+    },
+    {
+      "lemma": "hayır",
+      "de": "nein",
+      "wortart": "Wort"
+    },
+    {
+      "lemma": "sorun yok",
+      "de": "kein Problem",
+      "wortart": "Ausdruck",
+      "hinweis": "Wörtlich: „Problem gibt es nicht.“ Sehr nützlich im Alltag!"
+    },
+    {
+      "lemma": "aile",
+      "de": "Familie",
+      "wortart": "Nomen"
+    },
+    {
+      "lemma": "çay",
+      "de": "Tee",
+      "wortart": "Nomen",
+      "hinweis": "In der Türkei trinkt man Tee aus kleinen, tulpenförmigen Gläsern – den ganzen Tag."
+    }
+  ],
+  "text": [
+    {
+      "sprecher": "erzaehler",
+      "tr": "Yeni bir oda.",
+      "de": "Ein neues Zimmer."
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Lukas, bu oda. Nasıl?",
+      "de": "Lukas, das ist das Zimmer. Wie ist es?"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Oda küçük ama çok güzel!",
+      "de": "Das Zimmer ist klein, aber sehr schön!"
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Evet, oda küçük… ve valiz çok büyük!",
+      "de": "Ja, das Zimmer ist klein … und der Koffer sehr groß!"
+    },
+    {
+      "sprecher": "erzaehler",
+      "tr": "Bir yatak, bir masa ve iki pencere.",
+      "de": "Ein Bett, ein Tisch und zwei Fenster."
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Yatak çok iyi! Pencereler de büyük.",
+      "de": "Das Bett ist sehr gut! Die Fenster sind auch groß."
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Evler, evler, evler… ve deniz!",
+      "de": "Häuser, Häuser, Häuser … und das Meer!"
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Evet, deniz! Çok güzel, değil mi?",
+      "de": "Ja, das Meer! Sehr schön, oder?"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Evet! Deniz de güzel, oda da güzel.",
+      "de": "Ja! Das Meer ist schön, und das Zimmer auch."
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Ve bunlar ne?",
+      "de": "Und was ist das hier?"
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Kitaplar.",
+      "de": "Bücher."
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Çok kitap! Teşekkürler, Elif!",
+      "de": "So viele Bücher! Danke, Elif!"
+    },
+    {
+      "sprecher": "erzaehler",
+      "tr": "Can ve iki kedi.",
+      "de": "Can und zwei Katzen."
+    },
+    {
+      "sprecher": "can",
+      "tr": "Lukas! Kediler!",
+      "de": "Lukas! Katzen!"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "İki kedi! Merhaba kediler! Ben Lukas.",
+      "de": "Zwei Katzen! Hallo, Katzen! Ich bin Lukas."
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Bu Pamuk. Ve o kim?",
+      "de": "Das ist Pamuk. Und wer ist das?"
+    },
+    {
+      "sprecher": "can",
+      "tr": "O Duman. Duman küçük, Pamuk büyük.",
+      "de": "Das ist Duman. Duman ist klein, Pamuk ist groß."
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Hayır, hayır! Kediler, yatak yeni!",
+      "de": "Nein, nein! Katzen, das Bett ist neu!"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Sorun yok! Yeni oda, yeni aile, iki kedi… Çok güzel!",
+      "de": "Kein Problem! Neues Zimmer, neue Familie, zwei Katzen … Wunderschön!"
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Çocuklar! Çay!",
+      "de": "Kinder! Tee ist fertig!"
+    }
+  ],
+  "formen": {
+    "pencereler": {
+      "lemma": "pencere",
+      "de": "Fenster (Mehrzahl)",
+      "teile": [
+        {
+          "t": "pencere",
+          "de": "Fenster"
+        },
+        {
+          "t": "ler",
+          "de": "Mehrzahl",
+          "grammatik": "plural"
+        }
+      ]
+    },
+    "evler": {
+      "lemma": "ev",
+      "de": "Häuser",
+      "teile": [
+        {
+          "t": "ev",
+          "de": "Haus"
+        },
+        {
+          "t": "ler",
+          "de": "Mehrzahl",
+          "grammatik": "plural"
+        }
+      ]
+    },
+    "kitaplar": {
+      "lemma": "kitap",
+      "de": "Bücher",
+      "teile": [
+        {
+          "t": "kitap",
+          "de": "Buch"
+        },
+        {
+          "t": "lar",
+          "de": "Mehrzahl",
+          "grammatik": "plural"
+        }
+      ]
+    },
+    "kediler": {
+      "lemma": "kedi",
+      "de": "Katzen",
+      "teile": [
+        {
+          "t": "kedi",
+          "de": "Katze"
+        },
+        {
+          "t": "ler",
+          "de": "Mehrzahl",
+          "grammatik": "plural"
+        }
+      ]
+    },
+    "odalar": {
+      "lemma": "oda",
+      "de": "Zimmer (Mehrzahl)",
+      "teile": [
+        {
+          "t": "oda",
+          "de": "Zimmer"
+        },
+        {
+          "t": "lar",
+          "de": "Mehrzahl",
+          "grammatik": "plural"
+        }
+      ]
+    },
+    "masalar": {
+      "lemma": "masa",
+      "de": "Tische",
+      "teile": [
+        {
+          "t": "masa",
+          "de": "Tisch"
+        },
+        {
+          "t": "lar",
+          "de": "Mehrzahl",
+          "grammatik": "plural"
+        }
+      ]
+    },
+    "bunlar": {
+      "lemma": "bu",
+      "de": "diese (hier), das hier (Mehrzahl)",
+      "hinweis": "bu + n + lar: Das n ist ein Bindebuchstabe.",
+      "teile": [
+        {
+          "t": "bu",
+          "de": "dies"
+        },
+        {
+          "t": "n",
+          "de": "Bindebuchstabe",
+          "grammatik": "bindebuchstabe"
+        },
+        {
+          "t": "lar",
+          "de": "Mehrzahl",
+          "grammatik": "plural"
+        }
+      ]
+    },
+    "da": {
+      "lemma": "de",
+      "de": "auch",
+      "hinweis": "Auch „de“ folgt der Vokalharmonie: Nach a, ı, o, u wird es zu „da“ – oda da."
+    },
+    "çocuklar": {
+      "lemma": "çocuk",
+      "de": "Kinder",
+      "hinweis": "So ruft man auch junge Leute zusammen – auch wenn sie schon erwachsen sind.",
+      "teile": [
+        {
+          "t": "çocuk",
+          "de": "Kind"
+        },
+        {
+          "t": "lar",
+          "de": "Mehrzahl",
+          "grammatik": "plural"
+        }
+      ]
+    }
+  },
+  "grammatik": {
+    "id": "plural",
+    "titel": "Mehrzahl: -ler oder -lar?",
+    "erklaerung": [
+      "Für die Mehrzahl hängst du einfach eine Endung an das Wort: **-ler** oder **-lar**. ev → **evler** (Häuser), kitap → **kitaplar** (Bücher).",
+      "Welche Endung? Das entscheidet der **letzte Vokal** des Wortes. Das nennt man **Vokalharmonie**: Die Endung passt sich dem Wort an, damit es sich flüssig sprechen lässt.",
+      "Letzter Vokal **e, i, ö, ü** → **-ler**. Letzter Vokal **a, ı, o, u** → **-lar**.",
+      "Nach Zahlen und nach **çok** (viel) bleibt das Wort in der Einzahl: **iki kedi** (zwei Katzen), **çok kitap** (viele Bücher).",
+      "Die Vokalharmonie gilt sogar für das kleine Wort **de** (auch): deniz **de**, oda **da**."
+    ],
+    "beispiele": [
+      {
+        "tr": "Evler, evler, evler…",
+        "de": "Häuser, Häuser, Häuser …"
+      },
+      {
+        "tr": "Çocuklar! Çay!",
+        "de": "Kinder! Tee ist fertig!"
+      },
+      {
+        "tr": "Pencereler de büyük.",
+        "de": "Die Fenster sind auch groß."
+      },
+      {
+        "tr": "İki kedi! Merhaba kediler!",
+        "de": "Zwei Katzen! Hallo, Katzen!"
+      },
+      {
+        "tr": "Çok kitap!",
+        "de": "So viele Bücher!"
+      },
+      {
+        "tr": "Deniz de güzel, oda da güzel.",
+        "de": "Das Meer ist schön, und das Zimmer auch."
+      }
+    ],
+    "animation": {
+      "typ": "andocken",
+      "hinweis": "Achte auf den letzten Vokal: Er bestimmt die Farbe der Endung.",
+      "beispiele": [
+        {
+          "stamm": "ev",
+          "suffixe": [
+            "ler"
+          ],
+          "de": "Häuser"
+        },
+        {
+          "stamm": "kitap",
+          "suffixe": [
+            "lar"
+          ],
+          "de": "Bücher"
+        },
+        {
+          "stamm": "pencere",
+          "suffixe": [
+            "ler"
+          ],
+          "de": "Fenster (Mz.)"
+        },
+        {
+          "stamm": "oda",
+          "suffixe": [
+            "lar"
+          ],
+          "de": "Zimmer (Mz.)"
+        },
+        {
+          "stamm": "kedi",
+          "suffixe": [
+            "ler"
+          ],
+          "de": "Katzen"
+        }
+      ]
+    },
+    "eselsbruecke": "**Vorne** im Mund gesprochen (e, i, ö, ü) → helles **-ler**. **Hinten** im Mund gesprochen (a, ı, o, u) → dunkles **-lar**. Sag laut „e – i – ö – ü“ und dann „a – ı – o – u“: Du spürst, wie die Zunge nach hinten wandert.",
+    "typischeFehler": [
+      "„iki kediler“ – nach Zahlen kommt kein -ler! Richtig: iki kedi.",
+      "„çok kitaplar“ – nach „çok“ auch nicht! Richtig: çok kitap.",
+      "Auf den ersten statt auf den letzten Vokal schauen: pen-ce-re → letzter Vokal e → pencereler."
+    ]
+  },
+  "uebungen": [
+    {
+      "typ": "suffix",
+      "stamm": "kitap",
+      "aufgabe": "Mehrzahl: Bücher",
+      "bausteine": [
+        "ler",
+        "lar"
+      ],
+      "loesung": "kitaplar",
+      "tipp": "Der letzte Vokal in kitap ist a."
+    },
+    {
+      "typ": "suffix",
+      "stamm": "kedi",
+      "aufgabe": "Mehrzahl: Katzen",
+      "bausteine": [
+        "ler",
+        "lar"
+      ],
+      "loesung": "kediler",
+      "tipp": "Der letzte Vokal in kedi ist i."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "„Zwei Katzen“ heißt …",
+      "optionen": [
+        "iki kedi",
+        "iki kediler",
+        "iki kedilar"
+      ],
+      "richtig": 0,
+      "tipp": "Nach Zahlen bleibt das Wort in der Einzahl."
+    },
+    {
+      "typ": "luecke",
+      "satz": "Oda küçük ___ çok güzel.",
+      "de": "Das Zimmer ist klein, aber sehr schön.",
+      "loesungen": [
+        "ama"
+      ],
+      "wortbank": [
+        "ama",
+        "ve",
+        "de"
+      ],
+      "tipp": "Ein Gegensatz: klein – aber schön."
+    },
+    {
+      "typ": "suffix",
+      "stamm": "oda",
+      "aufgabe": "Mehrzahl: Zimmer",
+      "bausteine": [
+        "ler",
+        "lar"
+      ],
+      "loesung": "odalar",
+      "tipp": "Der letzte Vokal in oda ist a."
+    },
+    {
+      "typ": "hoeren",
+      "audio": "Yatak çok iyi! Pencereler de büyük.",
+      "frage": "Was ist groß?",
+      "optionen": [
+        "die Fenster",
+        "das Bett",
+        "das Zimmer"
+      ],
+      "richtig": 0,
+      "tipp": "pencere = Fenster."
+    },
+    {
+      "typ": "reihenfolge",
+      "de": "Duman ist klein, Pamuk ist groß.",
+      "loesung": "Duman küçük, Pamuk büyük.",
+      "tipp": "Erst der Name, dann die Eigenschaft – ein Wort für „ist“ brauchst du nicht."
+    },
+    {
+      "typ": "luecke",
+      "satz": "Deniz de güzel, oda ___ güzel.",
+      "de": "Das Meer ist schön, und das Zimmer auch.",
+      "loesungen": [
+        "da"
+      ],
+      "wortbank": [
+        "de",
+        "da"
+      ],
+      "tipp": "Welcher Vokal steht am Ende von „oda“?"
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Elif sagt: „Çok güzel, değil mi?“ – Was heißt „değil mi?“",
+      "optionen": [
+        "oder? / nicht wahr?",
+        "nein",
+        "kein Problem"
+      ],
+      "richtig": 0,
+      "tipp": "Es steht am Ende einer Aussage und will Zustimmung."
+    },
+    {
+      "typ": "suffix",
+      "stamm": "masa",
+      "aufgabe": "Mehrzahl: Tische",
+      "bausteine": [
+        "ler",
+        "lar"
+      ],
+      "loesung": "masalar",
+      "tipp": "Der letzte Vokal in masa ist a."
+    },
+    {
+      "typ": "hoeren",
+      "audio": "Sorun yok!",
+      "frage": "Was sagt Lukas?",
+      "optionen": [
+        "Kein Problem!",
+        "Nein, nein!",
+        "Sehr schön!"
+      ],
+      "richtig": 0,
+      "tipp": "Lukas ist ganz entspannt."
+    }
+  ],
+  "dialog": {
+    "figur": "elif",
+    "situation": "Elif zeigt dir dein neues Zimmer und will wissen, wie es dir gefällt.",
+    "start": "n1",
+    "knoten": {
+      "n1": {
+        "sagt": "Lukas, bu oda. Nasıl?",
+        "de": "Lukas, das ist das Zimmer. Wie ist es?",
+        "antworten": [
+          {
+            "tr": "Oda küçük ama çok güzel!",
+            "de": "Das Zimmer ist klein, aber sehr schön!",
+            "weiter": "n2",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Çok güzel! Teşekkürler!",
+            "de": "Sehr schön! Danke!",
+            "weiter": "n2",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Hayır.",
+            "de": "Nein.",
+            "weiter": "n1",
+            "bewertung": "falsch",
+            "rueckmeldung": "Elif fragt „wie?“ – und mit „nein“ wäre sie traurig. 😢"
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "çok güzel",
+            "oda çok güzel",
+            "oda küçük ama çok güzel",
+            "güzel",
+            "çok güzel teşekkürler",
+            "oda güzel"
+          ],
+          "weiter": "n2",
+          "hilfe": "Sag, dass das Zimmer schön ist: „… çok güzel“."
+        }
+      },
+      "n2": {
+        "sagt": "Ve deniz! Çok güzel, değil mi?",
+        "de": "Und das Meer! Sehr schön, oder?",
+        "antworten": [
+          {
+            "tr": "Evet, çok güzel!",
+            "de": "Ja, sehr schön!",
+            "weiter": "n3",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Evet! Deniz de güzel, oda da güzel.",
+            "de": "Ja! Das Meer ist schön, und das Zimmer auch.",
+            "weiter": "n3",
+            "bewertung": "gut",
+            "rueckmeldung": "Super – sogar mit Vokalharmonie: de / da!"
+          },
+          {
+            "tr": "Evet! Deniz de güzel, oda de güzel.",
+            "de": "Ja! Das Meer ist schön, und das Zimmer auch.",
+            "weiter": "n2",
+            "bewertung": "falsch",
+            "rueckmeldung": "Fast! Nach „oda“ (letzter Vokal a) wird aus de → da: „oda da“."
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "evet çok güzel",
+            "evet güzel",
+            "çok güzel",
+            "evet deniz de güzel oda da güzel",
+            "evet"
+          ],
+          "weiter": "n3",
+          "hilfe": "Stimm Elif zu: „Evet, …“"
+        }
+      },
+      "n3": {
+        "sagt": "Bunlar kitaplar. Çok kitap!",
+        "de": "Das hier sind Bücher. Ganz viele Bücher!",
+        "antworten": [
+          {
+            "tr": "Teşekkürler, Elif!",
+            "de": "Danke, Elif!",
+            "weiter": "n4",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Kitaplar çok güzel!",
+            "de": "Die Bücher sind sehr schön!",
+            "weiter": "n4",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Çok kitaplar!",
+            "de": "So viele Bücher!",
+            "weiter": "n3",
+            "bewertung": "falsch",
+            "rueckmeldung": "Nach „çok“ kommt keine Mehrzahl: „çok kitap“."
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "teşekkürler",
+            "teşekkürler elif",
+            "kitaplar çok güzel",
+            "çok güzel",
+            "çok kitap"
+          ],
+          "weiter": "n4",
+          "hilfe": "Bedank dich: „Teşekkürler!“"
+        }
+      },
+      "n4": {
+        "sagt": "Hayır, hayır! Kediler! Yatak yeni!",
+        "de": "Nein, nein! Die Katzen! Das Bett ist neu!",
+        "antworten": [
+          {
+            "tr": "Sorun yok! İki kedi, çok güzel!",
+            "de": "Kein Problem! Zwei Katzen, sehr schön!",
+            "weiter": "n5",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Hayır, hayır!",
+            "de": "Nein, nein!",
+            "weiter": "n5",
+            "bewertung": "geht",
+            "rueckmeldung": "Du darfst ruhig entspannter sein: „Sorun yok!“ (Kein Problem!)"
+          },
+          {
+            "tr": "İki kediler!",
+            "de": "Zwei Katzen!",
+            "weiter": "n4",
+            "bewertung": "falsch",
+            "rueckmeldung": "Nach Zahlen keine Mehrzahl: „iki kedi“."
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "sorun yok",
+            "sorun yok iki kedi",
+            "sorun yok çok güzel",
+            "merhaba kediler",
+            "sorun yok iki kedi çok güzel"
+          ],
+          "weiter": "n5",
+          "hilfe": "„Kein Problem“ heißt „Sorun yok“."
+        }
+      },
+      "n5": {
+        "sagt": "Hoş geldin, Lukas! Yeni ev, yeni aile!",
+        "de": "Willkommen, Lukas! Neues Zuhause, neue Familie!",
+        "ende": true
+      }
+    }
+  },
+  "zuPruefen": [
+    {
+      "stelle": "Lukas, bu oda. Nasıl?",
+      "grund": "Natürlicher wäre „İşte odan!“ (Hier ist dein Zimmer!) – „odan“ (dein Zimmer) kommt aber erst in Kapitel 9. Ist „Bu oda.“ als Vorstellung des Zimmers akzeptabel?"
+    }
+  ]
+}

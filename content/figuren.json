@@ -1,0 +1,12 @@
+[
+  { "id": "lukas", "name": "Lukas", "rolle": "Student aus Köln, 21", "farbe": "#dbeafe" },
+  { "id": "elif", "name": "Elif", "rolle": "Tochter der Familie Yılmaz, studiert Architektur", "farbe": "#fde2d8" },
+  { "id": "mehmet", "name": "Mehmet", "rolle": "Vater, Lehrer", "farbe": "#dcefe3" },
+  { "id": "ayse", "name": "Ayşe", "rolle": "Mutter, Ärztin", "farbe": "#d5f0ef" },
+  { "id": "can", "name": "Can", "rolle": "Sohn, 10 Jahre alt", "farbe": "#fdf1c7" },
+  { "id": "fatma", "name": "Fatma Babaanne", "rolle": "Großmutter (Mutter von Mehmet)", "farbe": "#ece3f7" },
+  { "id": "deniz", "name": "Deniz", "rolle": "Elifs beste Freundin, arbeitet in einem Buchcafé", "farbe": "#fbe0ec" },
+  { "id": "hasan", "name": "Hasan Amca", "rolle": "Besitzer des Ladens an der Ecke", "farbe": "#efe6d8" },
+  { "id": "pamuk", "name": "Pamuk", "rolle": "Kater der Familie", "farbe": "#f3f4f6" },
+  { "id": "erzaehler", "name": "Erzähler", "rolle": "", "farbe": "#f5efe3" }
+]

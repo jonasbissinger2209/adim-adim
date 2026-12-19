@@ -1,0 +1,288 @@
+{
+  "id": "b1-k01",
+  "buch": 1,
+  "nummer": 1,
+  "titel": "Merhaba!",
+  "untertitel": "Ankunft am Flughafen",
+  "einleitung": "Lukas aus Köln landet in İstanbul. Ein Jahr lang wird er bei Familie Yılmaz wohnen. Am Flughafen warten schon Elif und ihr Vater Mehmet auf ihn.",
+  "einstiegsphase": true,
+  "szene": { "bild": "flughafen" },
+  "neueWoerter": [
+    {
+      "lemma": "merhaba",
+      "de": "hallo",
+      "wortart": "Ausdruck",
+      "bild": "winken",
+      "einstieg": true,
+      "hinweis": "Passt immer: zu Freunden, zu Fremden, zu älteren Menschen."
+    },
+    {
+      "lemma": "havalimanı",
+      "de": "Flughafen",
+      "wortart": "Nomen",
+      "bild": "flugzeug",
+      "einstieg": true,
+      "eselsbruecke": "hava = Luft, liman = Hafen → „Lufthafen“ = Flughafen!"
+    },
+    {
+      "lemma": "hoş geldin",
+      "de": "willkommen (zu einer Person, per du)",
+      "wortart": "Ausdruck",
+      "bild": "tuer",
+      "einstieg": true,
+      "hinweis": "Wörtlich: „Du bist angenehm gekommen.“ Zu mehreren Personen oder höflich sagt man „hoş geldiniz“."
+    },
+    {
+      "lemma": "hoş bulduk",
+      "de": "danke (feste Antwort auf „hoş geldin“)",
+      "wortart": "Ausdruck",
+      "hinweis": "Wörtlich: „Wir haben es angenehm vorgefunden.“ Man antwortet immer so – auch wenn man allein ankommt."
+    },
+    {
+      "lemma": "teşekkürler",
+      "de": "danke",
+      "wortart": "Ausdruck",
+      "bild": "herz",
+      "einstieg": true,
+      "eselsbruecke": "Sprich es langsam: „Te-schek-kür-ler“ – denk an „Tee, Scheck, Kür“."
+    },
+    {
+      "lemma": "güzel",
+      "de": "schön",
+      "wortart": "Adjektiv",
+      "bild": "stern",
+      "einstieg": true,
+      "hinweis": "Das z summt wie das s in „Sonne“."
+    },
+    { "lemma": "evet", "de": "ja", "wortart": "Wort" },
+    { "lemma": "ben", "de": "ich", "wortart": "Pronomen" },
+    { "lemma": "nasıl", "de": "wie?", "wortart": "Fragewort" },
+    { "lemma": "iyi", "de": "gut", "wortart": "Adjektiv" },
+    {
+      "lemma": "siz",
+      "de": "Sie (höflich); ihr",
+      "wortart": "Pronomen",
+      "hinweis": "Zu älteren Menschen und Fremden sagt man „siz“ – wie unser „Sie“."
+    },
+    {
+      "lemma": "de",
+      "de": "auch",
+      "wortart": "Wort",
+      "hinweis": "Steht immer HINTER dem Wort, zu dem es gehört: ben de = ich auch. Es wird getrennt geschrieben."
+    },
+    { "lemma": "çok", "de": "sehr; viel", "wortart": "Wort" }
+  ],
+  "text": [
+    { "sprecher": "erzaehler", "tr": "İstanbul. Havalimanı.", "de": "İstanbul. Der Flughafen." },
+    { "sprecher": "elif", "tr": "Lukas?", "de": "Lukas?" },
+    { "sprecher": "lukas", "tr": "Evet, ben Lukas!", "de": "Ja, ich bin Lukas!" },
+    { "sprecher": "elif", "tr": "Merhaba Lukas! Ben Elif. Hoş geldin!", "de": "Hallo Lukas! Ich bin Elif. Willkommen!" },
+    { "sprecher": "lukas", "tr": "Hoş bulduk! Merhaba Elif!", "de": "Danke! Hallo Elif!" },
+    { "sprecher": "mehmet", "tr": "Merhaba Lukas, ben Mehmet. Hoş geldin!", "de": "Hallo Lukas, ich bin Mehmet. Willkommen!" },
+    { "sprecher": "lukas", "tr": "Hoş bulduk. Teşekkürler!", "de": "Danke schön. Vielen Dank!" },
+    { "sprecher": "mehmet", "tr": "Nasılsın, Lukas?", "de": "Wie geht es dir, Lukas?" },
+    { "sprecher": "lukas", "tr": "İyiyim, teşekkürler. Siz nasılsınız?", "de": "Mir geht es gut, danke. Wie geht es Ihnen?" },
+    { "sprecher": "mehmet", "tr": "Ben de iyiyim.", "de": "Mir geht es auch gut." },
+    { "sprecher": "elif", "tr": "Lukas, İstanbul nasıl?", "de": "Lukas, wie ist İstanbul?" },
+    { "sprecher": "lukas", "tr": "Çok güzel!", "de": "Sehr schön!" },
+    { "sprecher": "erzaehler", "tr": "İstanbul çok güzel.", "de": "İstanbul ist sehr schön." }
+  ],
+  "formen": {
+    "nasılsın": {
+      "lemma": "nasıl",
+      "de": "Wie geht es dir?",
+      "vorschau": true,
+      "hinweis": "Wörtlich: „Wie bist du?“ Die Endung -sın (du bist) lernst du in Kapitel 5 genauer kennen.",
+      "teile": [
+        { "t": "nasıl", "de": "wie" },
+        { "t": "sın", "de": "du bist", "grammatik": "personalendung" }
+      ]
+    },
+    "nasılsınız": {
+      "lemma": "nasıl",
+      "de": "Wie geht es Ihnen?",
+      "vorschau": true,
+      "hinweis": "Wörtlich: „Wie sind Sie?“ – die höfliche Form.",
+      "teile": [
+        { "t": "nasıl", "de": "wie" },
+        { "t": "sınız", "de": "Sie sind", "grammatik": "personalendung" }
+      ]
+    },
+    "iyiyim": {
+      "lemma": "iyi",
+      "de": "mir geht es gut (wörtlich: ich bin gut)",
+      "vorschau": true,
+      "hinweis": "Das y ist ein Bindebuchstabe zwischen zwei Vokalen.",
+      "teile": [
+        { "t": "iyi", "de": "gut" },
+        { "t": "y", "de": "Bindebuchstabe", "grammatik": "bindebuchstabe" },
+        { "t": "im", "de": "ich bin", "grammatik": "personalendung" }
+      ]
+    }
+  },
+  "grammatik": {
+    "id": "aussprache",
+    "titel": "Türkisch lesen – und Sätze ohne „sein“",
+    "erklaerung": [
+      "Gute Nachricht: Türkisch wird **fast genau so gesprochen, wie es geschrieben wird**. Jeder Buchstabe hat immer denselben Klang. Ein paar Buchstaben sind für dich neu oder klingen anders als im Deutschen – tippe unten auf die Karten.",
+      "Noch eine gute Nachricht: Für „ich bin“ oder „ist“ brauchst du oft **gar kein eigenes Wort**. **Ben Lukas.** heißt einfach „Ich bin Lukas.“ **İstanbul çok güzel.** heißt „İstanbul ist sehr schön.“"
+    ],
+    "beispiele": [
+      { "tr": "Ben Lukas.", "de": "Ich bin Lukas." },
+      { "tr": "Ben Elif.", "de": "Ich bin Elif." },
+      { "tr": "İstanbul çok güzel.", "de": "İstanbul ist sehr schön." },
+      { "tr": "Teşekkürler!", "de": "Danke!" }
+    ],
+    "animation": {
+      "typ": "buchstaben",
+      "buchstaben": [
+        { "zeichen": "ş", "wie": "wie „sch“ in „Schule“", "beispiel": "teşekkürler", "de": "danke" },
+        { "zeichen": "ç", "wie": "wie „tsch“ in „tschüss“", "beispiel": "çok", "de": "sehr" },
+        { "zeichen": "c", "wie": "wie „dsch“ in „Dschungel“", "beispiel": "Can", "de": "Can (Name)" },
+        { "zeichen": "s", "wie": "immer scharf wie in „Haus“ – nie wie in „Sonne“", "beispiel": "siz", "de": "Sie" },
+        { "zeichen": "z", "wie": "summend wie das s in „Sonne“", "beispiel": "güzel", "de": "schön" },
+        { "zeichen": "ı", "wie": "i ohne Punkt: dumpf, wie das e in „bitte“ – mit breiten Lippen", "beispiel": "nasıl", "de": "wie?" },
+        { "zeichen": "İ i", "wie": "ganz normales i – auch das große İ hat einen Punkt!", "beispiel": "İstanbul", "de": "İstanbul" },
+        { "zeichen": "y", "wie": "wie deutsches j in „ja“", "beispiel": "iyi", "de": "gut" },
+        { "zeichen": "v", "wie": "wie deutsches w", "beispiel": "evet", "de": "ja" },
+        { "zeichen": "h", "wie": "wird immer gesprochen, auch mitten im Wort", "beispiel": "merhaba", "de": "hallo" },
+        { "zeichen": "ğ", "wie": "wird nicht gesprochen – macht den Vokal davor lang", "beispiel": "değil", "de": "nicht" },
+        { "zeichen": "ö ü", "wie": "wie im Deutschen", "beispiel": "güzel", "de": "schön" }
+      ]
+    },
+    "eselsbruecke": "Bei **s** und **z** ist es genau „andersherum“ als im Deutschen: Das türkische **s** ist immer scharf (wie ß), das **z** summt wie eine Biene: „güzzzel“.",
+    "typischeFehler": [
+      "„siz“ mit weichem s sprechen. Richtig: scharfes s am Anfang, summendes z am Ende.",
+      "Auf „Hoş geldin!“ ebenfalls mit „Hoş geldin!“ antworten. Richtig ist immer: „Hoş bulduk!“",
+      "Ältere Menschen mit „Nasılsın?“ fragen. Höflicher ist: „Siz nasılsınız?“ – wie unser „Sie“.",
+      "ı und i verwechseln: „ı“ ohne Punkt ist ein ganz anderer Laut als „i“."
+    ]
+  },
+  "uebungen": [
+    {
+      "typ": "auswahl",
+      "frage": "Elif sagt: „Hoş geldin!“ – Was antwortet Lukas?",
+      "optionen": ["Hoş bulduk!", "Hoş geldin!", "Evet!"],
+      "richtig": 0,
+      "tipp": "Auf „Hoş geldin!“ gibt es immer dieselbe feste Antwort.",
+      "erklaerung": "„Hoş bulduk!“ ist die feste Antwort auf „Hoş geldin!“."
+    },
+    {
+      "typ": "hoeren",
+      "audio": "Teşekkürler!",
+      "frage": "Was bedeutet das?",
+      "optionen": ["Danke!", "Hallo!", "Willkommen!"],
+      "richtig": 0,
+      "tipp": "Denk an die Eselsbrücke „Tee – Scheck – Kür“."
+    },
+    {
+      "typ": "luecke",
+      "satz": "İyiyim, ___. Siz nasılsınız?",
+      "de": "Mir geht es gut, danke. Wie geht es Ihnen?",
+      "loesungen": ["teşekkürler"],
+      "wortbank": ["teşekkürler", "merhaba", "evet"],
+      "tipp": "Lukas bedankt sich für die Frage."
+    },
+    {
+      "typ": "reihenfolge",
+      "de": "İstanbul ist sehr schön.",
+      "loesung": "İstanbul çok güzel.",
+      "tipp": "Für „ist“ gibt es hier kein Wort. „çok“ (sehr) steht direkt vor „güzel“."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Mehmet ist älter als du. Wie fragst du ihn höflich: „Wie geht es Ihnen?“",
+      "optionen": ["Siz nasılsınız?", "Nasılsın?", "Ben de iyiyim."],
+      "richtig": 0,
+      "tipp": "Höflich = siz, wie unser „Sie“."
+    },
+    {
+      "typ": "hoeren",
+      "audio": "Ben de iyiyim.",
+      "frage": "Was hörst du?",
+      "optionen": ["Mir geht es auch gut.", "Ich bin Lukas.", "Sehr schön!"],
+      "richtig": 0,
+      "tipp": "„de“ heißt „auch“."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wie spricht man „ş“ aus – zum Beispiel in „teşekkürler“?",
+      "optionen": ["wie „sch“", "wie „s“", "wie „tsch“"],
+      "richtig": 0,
+      "tipp": "„tsch“ schreibt man im Türkischen „ç“."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "„Ben Elif.“ – Was bedeutet das?",
+      "optionen": ["Ich bin Elif.", "Ich habe Elif.", "Das ist Elif."],
+      "richtig": 0,
+      "tipp": "ben = ich. Das „bin“ steckt unsichtbar im Satz."
+    },
+    {
+      "typ": "reihenfolge",
+      "de": "Hallo Lukas! Ich bin Elif.",
+      "loesung": "Merhaba Lukas! Ben Elif.",
+      "tipp": "Zuerst die Begrüßung, dann „ich“ + Name."
+    }
+  ],
+  "dialog": {
+    "figur": "elif",
+    "situation": "Du bist Lukas und kommst gerade am Flughafen an. Elif wartet schon auf dich.",
+    "start": "n1",
+    "knoten": {
+      "n1": {
+        "sagt": "Merhaba! Ben Elif. Hoş geldin!",
+        "de": "Hallo! Ich bin Elif. Willkommen!",
+        "antworten": [
+          { "tr": "Hoş bulduk! Ben Lukas.", "de": "Danke! Ich bin Lukas.", "weiter": "n2", "bewertung": "gut", "rueckmeldung": "Perfekt – die feste Antwort und dein Name." },
+          { "tr": "Hoş geldin!", "de": "Willkommen!", "weiter": "n1", "bewertung": "falsch", "rueckmeldung": "Du bist doch angekommen, nicht Elif! Auf „Hoş geldin!“ antwortet man mit „Hoş bulduk!“." },
+          { "tr": "Teşekkürler. Ben Lukas.", "de": "Danke. Ich bin Lukas.", "weiter": "n2", "bewertung": "geht", "rueckmeldung": "Verständlich! Noch natürlicher ist aber „Hoş bulduk!“." }
+        ],
+        "eingabe": {
+          "akzeptiert": ["hoş bulduk", "hoş bulduk ben lukas", "hoş bulduk merhaba", "merhaba ben lukas", "hoş bulduk merhaba elif"],
+          "weiter": "n2",
+          "hilfe": "Antworte mit der festen Antwort auf „Hoş geldin“: „Hoş …“"
+        }
+      },
+      "n2": {
+        "sagt": "Nasılsın?",
+        "de": "Wie geht es dir?",
+        "antworten": [
+          { "tr": "İyiyim, teşekkürler.", "de": "Mir geht es gut, danke.", "weiter": "n3", "bewertung": "gut" },
+          { "tr": "Evet, iyi.", "de": "Ja, gut.", "weiter": "n3", "bewertung": "geht", "rueckmeldung": "Man versteht dich. Schöner ist: „İyiyim, teşekkürler.“" },
+          { "tr": "Siz nasılsınız?", "de": "Wie geht es Ihnen?", "weiter": "n2", "bewertung": "falsch", "rueckmeldung": "Erst antworten! Und Elif ist so alt wie du – „siz“ ist hier zu förmlich." }
+        ],
+        "eingabe": {
+          "akzeptiert": ["iyiyim", "iyiyim teşekkürler", "teşekkürler iyiyim", "çok iyiyim", "çok iyiyim teşekkürler"],
+          "weiter": "n3",
+          "hilfe": "„Mir geht es gut“ heißt „İyiyim“."
+        }
+      },
+      "n3": {
+        "sagt": "Ben de iyiyim. İstanbul nasıl?",
+        "de": "Mir geht es auch gut. Wie ist İstanbul?",
+        "antworten": [
+          { "tr": "Çok güzel!", "de": "Sehr schön!", "weiter": "n4", "bewertung": "gut" },
+          { "tr": "İstanbul çok güzel!", "de": "İstanbul ist sehr schön!", "weiter": "n4", "bewertung": "gut" },
+          { "tr": "Evet.", "de": "Ja.", "weiter": "n3", "bewertung": "falsch", "rueckmeldung": "„Evet“ heißt „ja“ – Elif fragt aber „wie?“. Versuch es mit „güzel“." }
+        ],
+        "eingabe": {
+          "akzeptiert": ["çok güzel", "istanbul çok güzel", "güzel", "istanbul güzel"],
+          "weiter": "n4",
+          "hilfe": "„schön“ heißt „güzel“, „sehr“ heißt „çok“."
+        }
+      },
+      "n4": {
+        "sagt": "Evet, İstanbul çok güzel! Hoş geldin, Lukas!",
+        "de": "Ja, İstanbul ist sehr schön! Willkommen, Lukas!",
+        "ende": true
+      }
+    }
+  },
+  "zuPruefen": [
+    {
+      "stelle": "Lukas, İstanbul nasıl?",
+      "grund": "Natürlich genug für „Wie gefällt dir İstanbul?“? Idiomatischer wäre „İstanbul'u nasıl buldun?“ – das ist für Kapitel 1 aber zu schwer."
+    }
+  ]
+}

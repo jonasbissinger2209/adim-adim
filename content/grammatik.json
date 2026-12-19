@@ -1,0 +1,23 @@
+[
+  { "id": "aussprache", "titel": "Aussprache und Buchstaben", "buch": 1, "kapitel": 1 },
+  { "id": "nominalsatz", "titel": "Sätze ohne „sein“", "buch": 1, "kapitel": 1 },
+  { "id": "demonstrativ", "titel": "bu / o, kim? ne?, bir", "buch": 1, "kapitel": 2 },
+  { "id": "plural", "titel": "Mehrzahl -ler/-lar (kleine Vokalharmonie)", "buch": 1, "kapitel": 3 },
+  { "id": "bindebuchstabe", "titel": "Bindebuchstaben (y, n, s)", "buch": 1, "kapitel": 3 },
+  { "id": "fragepartikel", "titel": "Fragewort mi/mı/mu/mü (große Vokalharmonie)", "buch": 1, "kapitel": 4 },
+  { "id": "personalendung", "titel": "Endungen für „sein“ (-im, -sin, -dir …)", "buch": 1, "kapitel": 5 },
+  { "id": "lokativ", "titel": "Ort: -de/-da/-te/-ta", "buch": 1, "kapitel": 6 },
+  { "id": "var-yok", "titel": "var / yok, değil", "buch": 1, "kapitel": 7 },
+  { "id": "zahlen", "titel": "Zahlen, kaç?", "buch": 1, "kapitel": 8 },
+  { "id": "possessiv", "titel": "Besitz-Endungen (evim, evin, evi …)", "buch": 1, "kapitel": 9 },
+  { "id": "praesens", "titel": "Präsens -iyor", "buch": 1, "kapitel": 10 },
+  { "id": "praesens-verneinung", "titel": "-iyor verneint und als Frage", "buch": 1, "kapitel": 11 },
+  { "id": "dativ", "titel": "Richtung: -e/-a", "buch": 1, "kapitel": 12 },
+  { "id": "ablativ", "titel": "Herkunft: -den/-dan", "buch": 1, "kapitel": 13 },
+  { "id": "akkusativ", "titel": "Bestimmtes Objekt: -i/-ı/-u/-ü", "buch": 1, "kapitel": 14 },
+  { "id": "uhrzeit", "titel": "Uhrzeit und Zeitangaben", "buch": 1, "kapitel": 15 },
+  { "id": "genitiv", "titel": "Genitiv + Besitz (Elif'in odası)", "buch": 1, "kapitel": 16 },
+  { "id": "infinitiv", "titel": "Grundform -mek/-mak, istemek", "buch": 1, "kapitel": 17 },
+  { "id": "imperativ", "titel": "Befehlsform, Höflichkeit, -elim", "buch": 1, "kapitel": 18 },
+  { "id": "ile", "titel": "ile / -le/-la (mit)", "buch": 1, "kapitel": 19 }
+]

@@ -1,0 +1,624 @@
+{
+  "id": "b1-k02",
+  "buch": 1,
+  "nummer": 2,
+  "titel": "Bu kim?",
+  "untertitel": "Die Familie Yılmaz",
+  "einleitung": "Das Taxi hält in Kadıköy, einem Stadtteil auf der asiatischen Seite von İstanbul. Lukas lernt den Rest der Familie kennen – und ein ganz besonderes Familienmitglied.",
+  "einstiegsphase": true,
+  "szene": {
+    "bild": "kadikoy"
+  },
+  "neueWoerter": [
+    {
+      "lemma": "ev",
+      "de": "Haus; Zuhause",
+      "wortart": "Nomen",
+      "bild": "haus",
+      "einstieg": true
+    },
+    {
+      "lemma": "kedi",
+      "de": "Katze, Kater",
+      "wortart": "Nomen",
+      "bild": "katze",
+      "einstieg": true
+    },
+    {
+      "lemma": "valiz",
+      "de": "Koffer",
+      "wortart": "Nomen",
+      "bild": "koffer",
+      "einstieg": true,
+      "eselsbruecke": "Klingt wie „Valise“ – so heißt der Koffer auch im Französischen."
+    },
+    {
+      "lemma": "babaanne",
+      "de": "Oma (die Mutter des Vaters)",
+      "wortart": "Nomen",
+      "bild": "oma",
+      "einstieg": true,
+      "eselsbruecke": "baba = Vater, anne = Mutter → babaanne = „Vater-Mutter“, also die Mutter des Vaters. Die Mutter der Mutter heißt „anneanne“."
+    },
+    {
+      "lemma": "çocuk",
+      "de": "Kind; junger Mensch",
+      "wortart": "Nomen",
+      "bild": "kind",
+      "einstieg": true
+    },
+    {
+      "lemma": "anne",
+      "de": "Mutter",
+      "wortart": "Nomen",
+      "bild": "mutter"
+    },
+    {
+      "lemma": "kardeş",
+      "de": "Geschwister: Bruder oder Schwester",
+      "wortart": "Nomen",
+      "hinweis": "Ein Wort für beide! Genauer: erkek kardeş (Bruder), kız kardeş (Schwester)."
+    },
+    {
+      "lemma": "bu",
+      "de": "dies, das (hier, in der Nähe)",
+      "wortart": "Pronomen"
+    },
+    {
+      "lemma": "o",
+      "de": "er, sie, es; das (dort)",
+      "wortart": "Pronomen",
+      "hinweis": "Türkisch unterscheidet nicht zwischen „er“ und „sie“ – beides heißt „o“."
+    },
+    {
+      "lemma": "kim",
+      "de": "wer?",
+      "wortart": "Fragewort"
+    },
+    {
+      "lemma": "ne",
+      "de": "was?; bei Ausrufen: was für ein …, wie …!",
+      "wortart": "Fragewort"
+    },
+    {
+      "lemma": "bir",
+      "de": "ein, eine; eins",
+      "wortart": "Zahl / Artikel"
+    },
+    {
+      "lemma": "ve",
+      "de": "und",
+      "wortart": "Wort"
+    },
+    {
+      "lemma": "büyük",
+      "de": "groß",
+      "wortart": "Adjektiv"
+    },
+    {
+      "lemma": "değil",
+      "de": "nicht; kein",
+      "wortart": "Wort"
+    }
+  ],
+  "text": [
+    {
+      "sprecher": "erzaehler",
+      "tr": "Havalimanı büyük, İstanbul çok büyük.",
+      "de": "Der Flughafen ist groß, İstanbul ist sehr groß."
+    },
+    {
+      "sprecher": "erzaehler",
+      "tr": "Kadıköy. Bir ev.",
+      "de": "Kadıköy. Ein Haus."
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Bu ev çok güzel!",
+      "de": "Dieses Haus ist sehr schön!"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Elif, bu kim?",
+      "de": "Elif, wer ist das?"
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Bu annem, Ayşe.",
+      "de": "Das ist meine Mutter, Ayşe."
+    },
+    {
+      "sprecher": "ayse",
+      "tr": "Merhaba Lukas! Hoş geldin!",
+      "de": "Hallo Lukas! Willkommen!"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Hoş bulduk! Siz nasılsınız?",
+      "de": "Danke! Wie geht es Ihnen?"
+    },
+    {
+      "sprecher": "ayse",
+      "tr": "İyiyim, teşekkürler.",
+      "de": "Mir geht es gut, danke."
+    },
+    {
+      "sprecher": "erzaehler",
+      "tr": "Bir çocuk ve bir kedi.",
+      "de": "Ein Kind und eine Katze."
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "O kim?",
+      "de": "Wer ist das (dort)?"
+    },
+    {
+      "sprecher": "elif",
+      "tr": "O Can, kardeşim.",
+      "de": "Das ist Can, mein Bruder."
+    },
+    {
+      "sprecher": "can",
+      "tr": "Merhaba! Bu ne?",
+      "de": "Hallo! Was ist das?"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Bu bir valiz.",
+      "de": "Das ist ein Koffer."
+    },
+    {
+      "sprecher": "can",
+      "tr": "Valiz çok büyük!",
+      "de": "Der Koffer ist sehr groß!"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Ve bu ne?",
+      "de": "Und was ist das?"
+    },
+    {
+      "sprecher": "can",
+      "tr": "„Ne“ değil, „kim“! Bu Pamuk!",
+      "de": "Nicht „was“, sondern „wer“! Das ist Pamuk!"
+    },
+    {
+      "sprecher": "erzaehler",
+      "tr": "Pamuk bir kedi.",
+      "de": "Pamuk ist ein Kater."
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Ve bu kim?",
+      "de": "Und wer ist das?"
+    },
+    {
+      "sprecher": "elif",
+      "tr": "Bu babaannem, Fatma.",
+      "de": "Das ist meine Oma, Fatma."
+    },
+    {
+      "sprecher": "fatma",
+      "tr": "Hoş geldin! Ne güzel çocuk!",
+      "de": "Willkommen! Was für ein netter junger Mann!"
+    },
+    {
+      "sprecher": "lukas",
+      "tr": "Teşekkürler!",
+      "de": "Danke!"
+    }
+  ],
+  "formen": {
+    "annem": {
+      "lemma": "anne",
+      "de": "meine Mutter",
+      "vorschau": true,
+      "hinweis": "Das -m am Ende heißt „mein“. Mehr dazu in Kapitel 9.",
+      "teile": [
+        {
+          "t": "anne",
+          "de": "Mutter"
+        },
+        {
+          "t": "m",
+          "de": "mein",
+          "grammatik": "possessiv"
+        }
+      ]
+    },
+    "kardeşim": {
+      "lemma": "kardeş",
+      "de": "mein Bruder / meine Schwester",
+      "vorschau": true,
+      "hinweis": "-im heißt „mein“. Mehr dazu in Kapitel 9.",
+      "teile": [
+        {
+          "t": "kardeş",
+          "de": "Geschwister"
+        },
+        {
+          "t": "im",
+          "de": "mein",
+          "grammatik": "possessiv"
+        }
+      ]
+    },
+    "babaannem": {
+      "lemma": "babaanne",
+      "de": "meine Oma (väterlicherseits)",
+      "vorschau": true,
+      "teile": [
+        {
+          "t": "babaanne",
+          "de": "Oma"
+        },
+        {
+          "t": "m",
+          "de": "mein",
+          "grammatik": "possessiv"
+        }
+      ]
+    }
+  },
+  "grammatik": {
+    "id": "demonstrativ",
+    "titel": "Bu kim? Bu ne? – Zeigen und fragen",
+    "erklaerung": [
+      "Mit **bu** zeigst du auf etwas in deiner Nähe: **bu ev** = dieses Haus. Allein heißt bu „das (hier)“: **Bu kim?** = Wer ist das?",
+      "**O** zeigt auf etwas weiter weg: **O kim?** = Wer ist das (dort)? Außerdem heißt o „er“, „sie“ oder „es“ – das Türkische macht da keinen Unterschied!",
+      "Fragen: **kim?** = wer? (für Menschen). **ne?** = was? (für Dinge und Tiere). Das Fragewort steht genau dort, wo später die Antwort steht: Bu **kim**? – Bu **Ayşe**.",
+      "Es gibt **keinen Artikel** wie „der, die, das“. **valiz** heißt „Koffer“ oder „der Koffer“. **bir** heißt „ein/eine“ (und auch „eins“): **bir kedi** = eine Katze.",
+      "Und wie in Kapitel 1: Ein Wort für „ist“ brauchst du nicht. **Bu bir valiz.** = Das ist ein Koffer."
+    ],
+    "beispiele": [
+      {
+        "tr": "Bu kim? – Bu annem, Ayşe.",
+        "de": "Wer ist das? – Das ist meine Mutter, Ayşe."
+      },
+      {
+        "tr": "O kim? – O Can.",
+        "de": "Wer ist das (dort)? – Das ist Can."
+      },
+      {
+        "tr": "Bu ne? – Bu bir valiz.",
+        "de": "Was ist das? – Das ist ein Koffer."
+      },
+      {
+        "tr": "Valiz çok büyük!",
+        "de": "Der Koffer ist sehr groß!"
+      }
+    ],
+    "animation": {
+      "typ": "satzbau",
+      "paare": [
+        {
+          "de": [
+            "Wer",
+            "ist",
+            "das?"
+          ],
+          "tr": [
+            "Bu",
+            "kim?"
+          ],
+          "weg": [
+            1
+          ],
+          "hinweis": "„ist“ fällt weg – und das Fragewort steht am Ende."
+        },
+        {
+          "de": [
+            "Das",
+            "ist",
+            "ein",
+            "Koffer."
+          ],
+          "tr": [
+            "Bu",
+            "bir",
+            "valiz."
+          ],
+          "weg": [
+            1
+          ],
+          "hinweis": "„ist“ fällt weg."
+        },
+        {
+          "de": [
+            "Der",
+            "Koffer",
+            "ist",
+            "sehr",
+            "groß!"
+          ],
+          "tr": [
+            "Valiz",
+            "çok",
+            "büyük!"
+          ],
+          "weg": [
+            0,
+            2
+          ],
+          "hinweis": "„der“ und „ist“ fallen weg."
+        }
+      ]
+    },
+    "eselsbruecke": "**b**u = **b**ei mir. **o** = „**o**h, dort drüben!“",
+    "typischeFehler": [
+      "Für Menschen „Bu ne?“ fragen. Für Menschen fragt man mit „kim?“.",
+      "Nach einem Artikel suchen: „der Koffer“ ist einfach „valiz“.",
+      "„o“ nur als „er“ verstehen: o heißt er, sie und es."
+    ]
+  },
+  "uebungen": [
+    {
+      "typ": "auswahl",
+      "frage": "Du zeigst auf Ayşe und fragst: „Wer ist das?“",
+      "optionen": [
+        "Bu kim?",
+        "Bu ne?",
+        "Ne güzel!"
+      ],
+      "richtig": 0,
+      "tipp": "Für Menschen: kim. Für Dinge: ne."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was bedeutet der Satz?",
+      "satz": "Bu bir valiz.",
+      "optionen": [
+        "Das ist ein Koffer.",
+        "Der Koffer ist groß.",
+        "Wer ist das?"
+      ],
+      "richtig": 0,
+      "tipp": "bir = ein, valiz = Koffer."
+    },
+    {
+      "typ": "luecke",
+      "satz": "Bu ___? – Bu bir kedi.",
+      "de": "Was ist das? – Das ist eine Katze.",
+      "loesungen": [
+        "ne"
+      ],
+      "wortbank": [
+        "ne",
+        "kim",
+        "ve"
+      ],
+      "tipp": "Eine Katze ist kein Mensch – welches Fragewort passt?",
+      "erklaerung": "Für Tiere fragt man mit „ne“ – auch wenn Can das bei Pamuk anders sieht. 😉"
+    },
+    {
+      "typ": "hoeren",
+      "audio": "O Can, kardeşim.",
+      "frage": "Wer ist Can?",
+      "optionen": [
+        "Elifs Bruder",
+        "Elifs Vater",
+        "der Kater"
+      ],
+      "richtig": 0,
+      "tipp": "kardeş = Bruder oder Schwester."
+    },
+    {
+      "typ": "reihenfolge",
+      "de": "Dieses Haus ist sehr schön.",
+      "loesung": "Bu ev çok güzel.",
+      "tipp": "„bu“ steht vor dem Wort, auf das du zeigst."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Was ist eine „babaanne“ genau?",
+      "optionen": [
+        "die Mutter des Vaters",
+        "die Mutter der Mutter",
+        "die Tante"
+      ],
+      "richtig": 0,
+      "tipp": "baba = Vater, anne = Mutter."
+    },
+    {
+      "typ": "hoeren",
+      "audio": "Valiz çok büyük!",
+      "frage": "Was sagt Can?",
+      "optionen": [
+        "Der Koffer ist sehr groß!",
+        "Das Haus ist sehr schön!",
+        "Was ist das?"
+      ],
+      "richtig": 0,
+      "tipp": "büyük = groß."
+    },
+    {
+      "typ": "reihenfolge",
+      "de": "Ein Kind und eine Katze.",
+      "loesung": "Bir çocuk ve bir kedi.",
+      "tipp": "„bir“ steht vor jedem der beiden Wörter."
+    },
+    {
+      "typ": "auswahl",
+      "frage": "Wiederholung: Ayşe sagt „Hoş geldin!“. Was antwortest du?",
+      "optionen": [
+        "Hoş bulduk!",
+        "Ne güzel!",
+        "Bu kim?"
+      ],
+      "richtig": 0,
+      "tipp": "Das hast du in Kapitel 1 gelernt."
+    }
+  ],
+  "dialog": {
+    "figur": "can",
+    "situation": "Can ist zehn und sehr neugierig. Er will alles über dich und deinen riesigen Koffer wissen.",
+    "start": "n1",
+    "knoten": {
+      "n1": {
+        "sagt": "Merhaba! Bu ne?",
+        "de": "Hallo! Was ist das? (Can zeigt auf deinen Koffer.)",
+        "antworten": [
+          {
+            "tr": "Bu bir valiz.",
+            "de": "Das ist ein Koffer.",
+            "weiter": "n2",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Bu kim?",
+            "de": "Wer ist das?",
+            "weiter": "n1",
+            "bewertung": "falsch",
+            "rueckmeldung": "Can fragt nach einem Ding – du stellst eine Frage nach einer Person."
+          },
+          {
+            "tr": "Bu Lukas.",
+            "de": "Das ist Lukas.",
+            "weiter": "n1",
+            "bewertung": "falsch",
+            "rueckmeldung": "Can zeigt auf den Koffer, nicht auf dich! 😄"
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "bu bir valiz",
+            "bir valiz",
+            "valiz",
+            "bu valiz"
+          ],
+          "weiter": "n2",
+          "hilfe": "Der Koffer heißt „valiz“, „ein“ heißt „bir“."
+        }
+      },
+      "n2": {
+        "sagt": "Valiz çok büyük!",
+        "de": "Der Koffer ist sehr groß!",
+        "antworten": [
+          {
+            "tr": "Evet, çok büyük!",
+            "de": "Ja, sehr groß!",
+            "weiter": "n3",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Teşekkürler!",
+            "de": "Danke!",
+            "weiter": "n3",
+            "bewertung": "geht",
+            "rueckmeldung": "Can macht kein Kompliment – er staunt nur. „Evet, çok büyük!“ passt besser."
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "evet çok büyük",
+            "evet büyük",
+            "çok büyük",
+            "evet"
+          ],
+          "weiter": "n3",
+          "hilfe": "Stimm ihm zu: „Evet, …“"
+        }
+      },
+      "n3": {
+        "sagt": "Ve bu kim?",
+        "de": "Und wer ist das? (Can hält Pamuk hoch.)",
+        "antworten": [
+          {
+            "tr": "Bu bir kedi.",
+            "de": "Das ist eine Katze.",
+            "weiter": "n4",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Bu Pamuk!",
+            "de": "Das ist Pamuk!",
+            "weiter": "n5",
+            "bewertung": "gut",
+            "rueckmeldung": "Can strahlt – du hast dir den Namen gemerkt!"
+          },
+          {
+            "tr": "Bu ne?",
+            "de": "Was ist das?",
+            "weiter": "n3",
+            "bewertung": "falsch",
+            "rueckmeldung": "Can will eine Antwort, keine Gegenfrage. 😉"
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "bu bir kedi",
+            "bir kedi",
+            "bu pamuk",
+            "pamuk",
+            "kedi"
+          ],
+          "weiter": "n5",
+          "hilfe": "Katze heißt „kedi“ – oder sag seinen Namen."
+        }
+      },
+      "n4": {
+        "sagt": "„Kedi“ değil! Bu Pamuk!",
+        "de": "Nicht „Katze“! Das ist Pamuk!",
+        "antworten": [
+          {
+            "tr": "Merhaba Pamuk!",
+            "de": "Hallo Pamuk!",
+            "weiter": "n5",
+            "bewertung": "gut"
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "merhaba pamuk",
+            "merhaba"
+          ],
+          "weiter": "n5",
+          "hilfe": "Begrüß Pamuk mit „Merhaba“."
+        }
+      },
+      "n5": {
+        "sagt": "Evet! Pamuk çok güzel!",
+        "de": "Genau! Pamuk ist sehr schön!",
+        "antworten": [
+          {
+            "tr": "Evet, Pamuk çok güzel!",
+            "de": "Ja, Pamuk ist sehr schön!",
+            "weiter": "n6",
+            "bewertung": "gut"
+          },
+          {
+            "tr": "Evet, çok güzel!",
+            "de": "Ja, sehr schön!",
+            "weiter": "n6",
+            "bewertung": "gut"
+          }
+        ],
+        "eingabe": {
+          "akzeptiert": [
+            "evet çok güzel",
+            "evet pamuk çok güzel",
+            "çok güzel",
+            "evet güzel"
+          ],
+          "weiter": "n6",
+          "hilfe": "Stimm zu: „Evet, çok …“"
+        }
+      },
+      "n6": {
+        "sagt": "Hoş geldin, Lukas!",
+        "de": "Willkommen, Lukas!",
+        "ende": true
+      }
+    }
+  },
+  "zuPruefen": [
+    {
+      "stelle": "„Ne“ değil, „kim“! Bu Pamuk!",
+      "grund": "Als kindlicher Witz gemeint (Pamuk ist für Can eine Person). Klingt das für Muttersprachler natürlich?"
+    },
+    {
+      "stelle": "Ne güzel çocuk!",
+      "grund": "Großmutter über einen 21-Jährigen – passt „çocuk“ liebevoll? Alternative: „Ne güzel bir çocuk!“ oder „Maşallah!“."
+    }
+  ]
+}

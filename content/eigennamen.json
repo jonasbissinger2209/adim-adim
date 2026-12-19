@@ -1,0 +1,15 @@
+[
+  { "name": "İstanbul", "de": "İstanbul – die größte Stadt der Türkei" },
+  { "name": "Kadıköy", "de": "Kadıköy – Stadtteil auf der asiatischen Seite von İstanbul" },
+  { "name": "Lukas", "de": "Lukas – Student aus Köln" },
+  { "name": "Elif", "de": "Elif – Tochter der Familie Yılmaz" },
+  { "name": "Mehmet", "de": "Mehmet – der Vater" },
+  { "name": "Ayşe", "de": "Ayşe – die Mutter" },
+  { "name": "Can", "de": "Can – der Sohn, 10 Jahre (das Wort „can“ heißt auch „Seele, Leben“)" },
+  { "name": "Fatma", "de": "Fatma – die Großmutter" },
+  { "name": "Pamuk", "de": "Pamuk – der weiße Kater („pamuk“ heißt „Watte“)" },
+  { "name": "Duman", "de": "Duman – der graue Kater der Nachbarn („duman“ heißt „Rauch“)" },
+  { "name": "Yılmaz", "de": "Yılmaz – Familienname der Gastfamilie" },
+  { "name": "Almanya", "de": "Almanya – Deutschland" },
+  { "name": "Köln", "de": "Köln – Lukas' Heimatstadt" }
+]
